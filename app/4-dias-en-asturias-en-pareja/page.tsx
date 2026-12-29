@@ -2,57 +2,362 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Qué ver en Asturias en 4 días: ruta en pareja",
-  description: "Organizad una ruta de 4 días por Asturias en pareja: Oviedo, Gijón, la costa oriental y los paisajes de los Picos de Europa, con consejos para elegir dónde dormir.",
+  title: "Asturias en pareja en 4 días: qué ver y cómo organizar la ruta",
+  description:
+    "Una ruta de 4 días por Asturias en pareja con visitas concretas, playas, restaurantes, experiencias sidreras y alojamientos con personalidad. Del centro al oriente.",
   alternates: { canonical: "/4-dias-en-asturias-en-pareja/" },
 };
 
 const days = [
-  { day: "DÍA 01", place: "Oviedo", title: "Empezad por una ciudad que invita a pasear", text: "Reservad el primer día para conocer Oviedo sin demasiadas obligaciones: el casco histórico, sus plazas y el entorno de la catedral. Si os apetece completar la visita, podéis acercaros al prerrománico del Naranco. Es un comienzo cómodo para aterrizar y disfrutar de la ciudad a pie.", note: "Noche recomendada · Oviedo" },
-  { day: "DÍA 02", place: "Gijón y el litoral central", title: "Una jornada entre ciudad y mar", text: "Continuad hacia Gijón para recorrer Cimavilla, acercaros a la playa de San Lorenzo y disfrutar del ambiente junto al mar. Si preferís dedicar más tiempo a los paisajes abiertos, podéis sustituir parte de la visita urbana por una parada en el entorno del cabo Peñas. Elegid una alternativa: intentar abarcarlo todo puede convertir el día en una sucesión de desplazamientos.", note: "Segunda noche · Oviedo o alrededores" },
-  { day: "DÍA 03", place: "Ribadesella y Llanes", title: "La costa oriental, sin recorrerla a toda prisa", text: "Cambiad de base hacia el oriente y dedicad el día a descubrir alguno de sus pueblos y paisajes costeros. Ribadesella permite combinar paseo, casco urbano y desembocadura; Llanes ofrece un conjunto histórico muy agradable y acceso a diferentes tramos de costa. No hace falta visitar cada playa: escoged una o dos paradas y dejad margen para caminar.", note: "Noche recomendada · Ribadesella o Llanes" },
-  { day: "DÍA 04", place: "Cangas de Onís y Covadonga", title: "Del paisaje de montaña al final del viaje", text: "Terminad con una jornada de interior. Cangas de Onís es una buena puerta de entrada al oriente asturiano y al entorno de Covadonga. Según la época del año y las condiciones de acceso, podéis plantearos subir a los Lagos; comprobad siempre las restricciones y el transporte vigentes antes de salir. Si preferís un día más tranquilo, quedaos en Cangas y el entorno del Santuario.", note: "Fin de la ruta · regreso desde el oriente" },
+  {
+    number: "01",
+    region: "Centro de Asturias",
+    title: "Oviedo: empezar el viaje caminando y terminarlo con vistas",
+    intro:
+      "El primer día no necesita grandes desplazamientos. Oviedo funciona especialmente bien para llegar, dejar el coche y recorrer el centro a pie. La propuesta es combinar el casco histórico con una visita al Naranco, en lugar de limitarse a pasear por las calles más conocidas.",
+    morning: [
+      "Comenzad en la plaza del Fontán y el mercado. Es una buena zona para tomar algo y entrar en el ritmo de la ciudad antes de recorrer el casco antiguo.",
+      "Continuad hacia la plaza de la Constitución, la plaza de Trascorrales y la Catedral. No hace falta convertir la mañana en una carrera de monumentos: merece la pena detenerse en las plazas y calles pequeñas que conectan estos puntos.",
+    ],
+    afternoon: [
+      "Reservad un rato para el monte Naranco y el conjunto prerrománico. Santa María del Naranco y San Miguel de Lillo ofrecen una visita cultural muy distinta a la del centro urbano. Comprobad los horarios de acceso antes de subir.",
+      "Si preferís no hacer otra visita monumental, quedaos en la ciudad y alargad el paseo por el Campo de San Francisco y las calles comerciales del centro.",
+    ],
+    meal: "Para una comida o cena especial, Ca’ Suso trabaja la cocina asturiana desde una perspectiva contemporánea y con atención al producto. Si os apetece una comida más tradicional en pleno casco antiguo, El Fondín de Trascorrales es una alternativa. Son dos estilos distintos: elegid según el tipo de primera noche que os apetezca.",
+    mealLinks: [
+      { label: "Ca’ Suso", url: "https://ca-suso.com/" },
+      { label: "El Fondín de Trascorrales", url: "https://www.google.com/maps/search/?api=1&query=El+Fondin+de+Trascorrales+Oviedo" },
+    ],
+    together:
+      "Una buena forma de cerrar el día es subir al Naranco al final de la tarde si el tiempo acompaña. No es una actividad organizada ni hace falta reservar: es simplemente cambiar el último paseo urbano por una panorámica de Oviedo y su entorno.",
+    overnight: "Primera noche en Oviedo.",
+    practical:
+      "Dejad el coche aparcado durante la visita al centro. El Naranco sí requiere desplazamiento; agrupadlo en una sola salida para no perder tiempo entrando y saliendo de la ciudad.",
+  },
+  {
+    number: "02",
+    region: "Gijón y Lavandera",
+    title: "Gijón: mar por la mañana y cultura sidrera por la tarde",
+    intro:
+      "La segunda jornada mezcla dos caras de Gijón: la ciudad abierta al Cantábrico y el paisaje rural de las parroquias del interior. Es una combinación más interesante que dedicar todo el día a recorrer el paseo marítimo.",
+    morning: [
+      "Empezad en Cimavilla y recorred sus calles hasta el Elogio del Horizonte. Después podéis bajar hacia la playa de San Lorenzo y continuar por el paseo si os apetece una mañana junto al mar.",
+      "Si os interesa la historia y preferís una visita menos habitual, cambiad parte del paseo por el Parque Arqueológico-Natural de la Campa Torres. Es un antiguo asentamiento fortificado junto a la costa y la entrada es gratuita; consultad los horarios antes de ir.",
+    ],
+    afternoon: [
+      "Salid hacia Lavandera, a unos diez kilómetros de Gijón, para conocer Casa Trabanco. La visita Orígenes explica la elaboración tradicional de la sidra e incluye degustación y un pequeño curso de escanciado.",
+      "Si queréis dedicarle más tiempo, la experiencia Orígenes y Túnel de la Sidra añade un paseo por el entorno, las pomaradas y la visita a un antiguo túnel ferroviario utilizado como bodega. Dura aproximadamente dos horas y requiere reserva previa.",
+    ],
+    meal: "Casa Trabanco también tiene restaurante en el propio llagar, con cocina asturiana y producto de su huerta. Es una opción coherente si reserváis la visita y queréis concentrar la experiencia en el mismo lugar. Para una cena de cocina japonesa con producto del Cantábrico en Gijón, Fumu propone un menú omakase; sus turnos publicados son a las 15:00 y a las 22:15, por lo que conviene organizar el día alrededor de la reserva.",
+    mealLinks: [
+      { label: "Casa Trabanco: restaurante y visitas", url: "https://www.casatrabanco.com/" },
+      { label: "Fumu: carta y reservas", url: "https://www.fumuomakase.es/" },
+    ],
+    together:
+      "La visita al túnel de la sidra es la experiencia diferente de esta jornada: no es solo una degustación, sino una forma de conocer el paisaje de manzanos y una parte de la historia industrial y sidrera del concejo.",
+    overnight: "Segunda noche en Oviedo.",
+    practical:
+      "Las visitas de Casa Trabanco tienen días y horarios según temporada. Consultad el calendario oficial y reservad antes de organizar el resto de la jornada. El recorrido ampliado incluye desniveles y escaleras.",
+  },
+  {
+    number: "03",
+    region: "Ribadesella y costa oriental",
+    title: "Ribadesella: una cueva, un pueblo escondido y una playa protegida",
+    intro:
+      "Este día marca el cambio de base hacia el oriente. En vez de intentar visitar muchas playas, proponemos tres paradas que cuentan historias distintas: arte paleolítico, una carretera que atraviesa una cueva y un arenal protegido entre acantilados.",
+    morning: [
+      "Si viajáis entre marzo y octubre y conseguís entrada, empezad por la cueva de Tito Bustillo. La visita al panel principal es guiada, tiene aforo muy reducido y no está disponible todo el año; reservad con antelación y comprobad el calendario de la temporada.",
+      "Acercaos después a la Cuevona de Cueves, a unos cinco kilómetros de Ribadesella. Es una cavidad natural de unos 300 metros que constituye el acceso al pueblo. La visita es gratuita, pero el paso de vehículos está restringido a residentes: respetad la señalización y las zonas de aparcamiento.",
+    ],
+    afternoon: [
+      "Terminad la parte de costa en la playa de Vega y el desfiladero de Entrepeñes. El conjunto está protegido por sus valores geológicos y naturales; utilizad los accesos habilitados y evitad pisar la vegetación de las dunas.",
+      "Si el mar está movido y las condiciones son seguras, podéis sustituir parte de la tarde por una visita a los Bufones de Pría. El fenómeno se aprecia mejor con fuerte marejada, pero nunca hay que acercarse al borde de los acantilados ni situarse sobre las grietas.",
+    ],
+    meal: "Para convertir la parada en la playa de Vega en una comida especial, Güeyu Mar trabaja pescados y mariscos del Cantábrico y está junto al arenal. Abre para comidas y recomienda reservar por teléfono. Si preferís quedaros en Ribadesella, Quince Nudos es otra opción de cocina marinera y arroces; La Huertona ofrece una propuesta de mercado y brasa.",
+    mealLinks: [
+      { label: "Güeyu Mar: información y reservas", url: "https://gueyumar.es/reservas/" },
+      { label: "Quince Nudos", url: "https://www.google.com/maps/search/?api=1&query=Quince+Nudos+Ribadesella" },
+      { label: "La Huertona", url: "https://www.google.com/maps/search/?api=1&query=La+Huertona+Ribadesella" },
+    ],
+    together:
+      "La Cuevona es una de esas paradas que se recuerdan precisamente porque no se parece a una visita monumental convencional. Combinadla con un paseo por Vega y tendréis una jornada variada sin encadenar demasiados kilómetros.",
+    overnight: "Tercera noche en el entorno de Ribadesella, Nueva o Llanes.",
+    practical:
+      "La visita a Tito Bustillo está sujeta a temporada, cupo y reserva. La Cuevona es una vía de acceso a un pueblo habitado, no una carretera turística para atravesar en coche.",
+  },
+  {
+    number: "04",
+    region: "Cangas de Onís y Covadonga",
+    title: "Picos de Europa: elegir bien entre los Lagos y un día más tranquilo",
+    intro:
+      "El último día se reserva para el interior del oriente. Covadonga y los Lagos son una visita muy conocida, pero no siempre encajan igual: el acceso depende de la época, la regulación y la meteorología. La jornada debe organizarse alrededor de esas condiciones, no al revés.",
+    morning: [
+      "Salid temprano hacia Cangas de Onís y continuad hasta Covadonga. Si tenéis previsto subir a los Lagos, comprobad el plan de acceso vigente, los aparcamientos habilitados y la hora del autobús. En los periodos regulados no se permite subir con vehículo particular.",
+      "Si el acceso está disponible y el tiempo acompaña, dedicad la mañana a los Lagos Enol y Ercina, sin saliros de los caminos señalizados. Llevad ropa de abrigo y calzado adecuado incluso en meses cálidos.",
+    ],
+    afternoon: [
+      "A la vuelta, reservad tiempo para el Santuario de Covadonga y para pasear por Cangas de Onís. No intentéis añadir otra gran excursión: después de varios días de carretera, es mejor dejar espacio para comer con calma y emprender el regreso.",
+      "Si no podéis o no queréis subir a los Lagos, convertid la jornada en un recorrido más pausado por Covadonga y Cangas. Otra alternativa es dedicar el día a Llanes y los Bufones de Pría, especialmente si preferís seguir explorando la costa.",
+    ],
+    meal: "En Cangas de Onís podéis optar por una comida tradicional en La Sifonería, conocida por su cocina asturiana y sus raciones para compartir. Si os apetece comer junto al entorno del Puente Romano, La Peskatería combina mariscos, pescados y arroces. Reservad y consultad la carta actual antes de desplazaros.",
+    mealLinks: [
+      { label: "La Sifonería", url: "https://www.google.com/maps/search/?api=1&query=La+Sifoneria+Cangas+de+Onis" },
+      { label: "La Peskatería", url: "https://www.google.com/maps/search/?api=1&query=La+Peskateria+Cangas+de+Onis" },
+    ],
+    together:
+      "El plan en pareja aquí no consiste en añadir actividades por añadirlas: consiste en escoger una sola gran visita de montaña y disfrutarla sin prisas. Si el día está despejado, los Lagos; si no, una jornada corta entre Covadonga y Cangas será una mejor decisión.",
+    overnight: "Fin de la ruta. Si el regreso es largo, valorad añadir una noche en Asturias.",
+    practical:
+      "La regulación de los Lagos cambia según fechas y afluencia. Consultad siempre la información oficial el día de planificar y comprad el transporte con antelación cuando sea necesario.",
+  },
+];
+
+const accommodation = [
+  {
+    area: "Primera base · noches 1 y 2",
+    title: "Oviedo: dormir en el centro o convertir el hotel en parte del viaje",
+    text:
+      "Si queréis salir a cenar y recorrer la ciudad a pie, elegid un alojamiento céntrico. Si preferís que el hotel sea también un plan, podéis dormir fuera del centro y reservar un rato para el spa o para disfrutar del entorno.",
+    options: [
+      {
+        name: "Princesa Munia Hotel & Spa",
+        detail:
+          "Una opción céntrica para combinar visitas a pie con un rato de spa. Encaja si no queréis depender del coche por la noche.",
+        url: "https://www.hotelprincesamunia.com/",
+      },
+      {
+        name: "Castillo del Bosque La Zoreda",
+        detail:
+          "Una estancia de carácter señorial en un entorno arbolado a las afueras de Oviedo. Tiene sentido si buscáis una noche especial y os movéis en coche.",
+        url: "https://www.lazoreda.com/",
+      },
+    ],
+  },
+  {
+    area: "Segunda base · noches 3 y 4",
+    title: "Oriente: elegir entre dormir bajo las estrellas o en una casona rural",
+    text:
+      "Para esta parte de la ruta, buscad una base entre Ribadesella y Llanes. Así tendréis a mano la costa oriental y podréis salir hacia Cangas de Onís sin cruzar Asturias de un extremo a otro.",
+    options: [
+      {
+        name: "Burbujas del Sella",
+        detail:
+          "Un glamping en Meluerda, Ribadesella, pensado para dormir en un entorno privado y observar el cielo. Es la alternativa más singular si os apetece que el alojamiento sea una experiencia.",
+        url: "https://burbujasdelsella.com/",
+      },
+      {
+        name: "Hotel Rural Valleoscuru",
+        detail:
+          "En Tresgrandas, concejo de Llanes. Tiene llagar propio, habitaciones con personalidad y experiencias ligadas a la sidra; una buena elección si os interesa el entorno rural.",
+        url: "https://www.valleoscuru.com/",
+      },
+      {
+        name: "Hotel Rural Arredondo",
+        detail:
+          "Una quintana asturiana rehabilitada, rodeada de una finca amplia a los pies de la sierra del Cuera. Algunas suites cuentan con chimenea y bañera de hidromasaje.",
+        url: "https://www.hotelrural-arredondo.com/",
+      },
+    ],
+  },
 ];
 
 export default function FourDaysPage() {
   return (
-    <main className="article-page">
+    <main className="guide-page">
       <header className="site-header">
-        <Link className="wordmark" href="/" aria-label="Asturias en pareja, inicio"><span className="wordmark-main">asturias<span className="wordmark-dot">.</span></span><span className="wordmark-sub">en pareja</span></Link>
-        <nav className="main-nav" aria-label="Navegación principal"><Link href="/">Inicio</Link><a href="#ruta">La ruta</a><a href="#organizar">Organizar el viaje</a></nav>
+        <Link className="wordmark" href="/" aria-label="Asturias en pareja, inicio">
+          <span className="wordmark-main">asturias<span className="wordmark-dot">.</span></span>
+          <span className="wordmark-sub">en pareja</span>
+        </Link>
+        <nav className="main-nav" aria-label="Navegación principal">
+          <Link href="/">Inicio</Link>
+          <a href="#itinerario">Itinerario</a>
+          <a href="#dormir">Dónde dormir</a>
+          <a href="#consejos">Consejos</a>
+        </nav>
         <span className="header-note">GUÍA DE VIAJE · 4 DÍAS</span>
       </header>
-      <section className="article-hero">
-        <div className="article-breadcrumb"><Link href="/">Inicio</Link><span>/</span><span>Itinerarios</span><span>/</span><span>4 días en Asturias</span></div>
-        <p className="eyebrow"><span className="eyebrow-mark" /> ITINERARIO · ASTURIAS EN PAREJA</p>
-        <h1>Qué ver en Asturias en 4 días: <em>una ruta para disfrutar en pareja</em></h1>
-        <p className="article-lead">Cuatro días dan para descubrir algunos de los contrastes más especiales de Asturias. La clave está en ordenar bien el recorrido, elegir dos zonas donde dormir y no intentar llegar a todas partes.</p>
-        <div className="article-meta"><span>4 DÍAS</span><span>2 BASES RECOMENDADAS</span><span>CIUDAD · COSTA · MONTAÑA</span></div>
-        <div className="article-art" aria-hidden="true"><div className="article-art-sun" /><div className="article-art-hill one" /><div className="article-art-hill two" /><div className="article-art-hill three" /><span>DEL CENTRO AL ORIENTE</span></div>
+
+      <section className="guide-hero">
+        <div className="guide-breadcrumb">
+          <Link href="/">Inicio</Link><span>/</span><span>Rutas por Asturias</span><span>/</span><span>4 días en pareja</span>
+        </div>
+        <div className="guide-hero-grid">
+          <div>
+            <p className="guide-kicker">ITINERARIO · CENTRO Y ORIENTE DE ASTURIAS</p>
+            <h1>Asturias en pareja en 4 días: qué ver y cómo organizar la ruta</h1>
+            <p className="guide-deck">
+              Cuatro días para combinar una ciudad histórica, una jornada junto al Cantábrico,
+              una costa llena de rincones singulares y una última escapada a los Picos de Europa.
+              Con restaurantes concretos, experiencias que merece la pena reservar y alojamientos
+              que también forman parte del viaje.
+            </p>
+            <div className="guide-facts">
+              <div><strong>4 días</strong><span>Duración orientativa</span></div>
+              <div><strong>2 bases</strong><span>Para no cambiar cada noche</span></div>
+              <div><strong>En coche</strong><span>La opción más práctica</span></div>
+              <div><strong>Centro + oriente</strong><span>Una ruta sin cruzar toda Asturias</span></div>
+            </div>
+          </div>
+          <aside className="guide-summary">
+            <p className="guide-summary-label">LA IDEA DEL VIAJE</p>
+            <p className="guide-summary-title">Menos paradas. Mejores elecciones.</p>
+            <p>No se trata de coleccionar pueblos y playas. Se trata de combinar lugares conocidos con experiencias concretas, comer bien y reservar tiempo para disfrutar del alojamiento y de cada zona.</p>
+            <a href="#itinerario">Ver el recorrido completo <span>↓</span></a>
+          </aside>
+        </div>
       </section>
-      <section className="article-intro" id="ruta">
-        <div><span className="article-section-number">01 / EL RECORRIDO</span><h2>Una primera ruta para conocer <em>varios paisajes asturianos</em>.</h2></div>
-        <div><p>Esta propuesta combina Oviedo y Gijón con una aproximación a la costa oriental y al entorno de los Picos de Europa. Está pensada para quienes viajan en coche y quieren conocer lugares diferentes sin cambiar de alojamiento cada noche.</p><p>El recorrido es orientativo: ajustad las paradas al tiempo disponible, la meteorología y vuestro punto de llegada. Si preferís un viaje más pausado, es mejor quitar una visita que pasar el día mirando el reloj.</p></div>
+
+      <nav className="guide-index" aria-label="Contenido de la guía">
+        <span>EN ESTA GUÍA</span>
+        <a href="#antes-de-salir">Antes de salir</a>
+        <a href="#itinerario">Los cuatro días</a>
+        <a href="#dormir">Dónde dormir</a>
+        <a href="#planes-extra">Planes diferentes</a>
+        <a href="#consejos">Consejos prácticos</a>
+      </nav>
+
+      <section className="guide-prelude" id="antes-de-salir">
+        <div className="guide-prelude-heading">
+          <span className="guide-section-no">00 / PLANTEAMIENTO</span>
+          <h2>La ruta está pensada para disfrutar, no para pasar el día en el coche.</h2>
+        </div>
+        <div className="guide-prelude-copy">
+          <p>La propuesta empieza en Oviedo y termina en el oriente asturiano. Las dos primeras noches se hacen en Oviedo; las dos últimas, en el entorno de Ribadesella o Llanes. Así se evita cambiar de alojamiento cada día y se reduce el recorrido de vuelta.</p>
+          <p>Es una ruta para quienes viajan en coche y quieren combinar imprescindibles con algunas visitas menos habituales. No pretende cubrir toda Asturias: el occidente, los Oscos y buena parte de la montaña central merecen otro viaje.</p>
+          <div className="guide-route-line">
+            <span>OVIEDO</span><i /><span>GIJÓN</span><i /><span>RIBADESELLA</span><i /><span>COVADONGA</span>
+          </div>
+        </div>
       </section>
-      <section className="day-list">
-        {days.map((item, index) => (
-          <article className="day-row" key={item.day}>
-            <div className="day-marker"><span>{item.day}</span><b>0{index + 1}</b></div>
-            <div className="day-copy"><p className="mini-kicker">{item.place}</p><h2>{item.title}</h2><p>{item.text}</p><span className="day-note">{item.note}</span></div>
-            <div className="day-decoration" aria-hidden="true"><span>0{index + 1}</span><i /></div>
+
+      <section className="guide-itinerary" id="itinerario">
+        <div className="guide-section-heading">
+          <div><span className="guide-section-no">01 / EL ITINERARIO</span><h2>Cuatro días, cuatro maneras de conocer Asturias.</h2></div>
+          <p>El orden permite avanzar desde el centro hacia el oriente. Cada día tiene una visita principal y una alternativa para no convertir el viaje en una lista interminable.</p>
+        </div>
+
+        {days.map((day) => (
+          <article className="guide-day" key={day.number}>
+            <div className="guide-day-aside">
+              <span className="guide-day-number">{day.number}</span>
+              <span className="guide-day-region">{day.region}</span>
+              <span className="guide-day-sleep">{day.overnight}</span>
+            </div>
+            <div className="guide-day-content">
+              <h3>{day.title}</h3>
+              <p className="guide-day-intro">{day.intro}</p>
+              <div className="guide-day-columns">
+                <div>
+                  <h4>Por la mañana</h4>
+                  <ul>{day.morning.map((item) => <li key={item}>{item}</li>)}</ul>
+                </div>
+                <div>
+                  <h4>Por la tarde</h4>
+                  <ul>{day.afternoon.map((item) => <li key={item}>{item}</li>)}</ul>
+                </div>
+              </div>
+              <div className="guide-recommendation">
+                <span className="guide-label">DÓNDE COMER</span>
+                <p>{day.meal}</p>
+                <div className="guide-text-links">
+                  {day.mealLinks.map((link) => (
+                    <a href={link.url} key={link.label} target="_blank" rel="noopener noreferrer">{link.label} ↗</a>
+                  ))}
+                </div>
+              </div>
+              <div className="guide-couple-note">
+                <span className="guide-label">EL PLAN PARA DOS</span>
+                <p>{day.together}</p>
+              </div>
+              <div className="guide-practical">
+                <strong>Antes de ir</strong>
+                <p>{day.practical}</p>
+              </div>
+            </div>
           </article>
         ))}
       </section>
-      <section className="planning-section" id="organizar">
-        <p className="mini-kicker">02 / ANTES DE SALIR</p><h2>Dónde dormir para aprovechar <em>los cuatro días</em></h2>
-        <div className="planning-grid">
-          <article><span>BASE 01 · NOCHES 1 Y 2</span><h3>Oviedo y el centro de Asturias</h3><p>Una base práctica para las primeras jornadas, especialmente si queréis combinar Oviedo con Gijón y el litoral central. Os permite evitar hacer y deshacer maletas cada día.</p></article>
-          <article><span>BASE 02 · NOCHES 3 Y 4</span><h3>Ribadesella, Llanes o alrededores</h3><p>Trasladaos al oriente para dedicar más tiempo a la costa y al entorno de Cangas de Onís y Covadonga. Elegid el alojamiento según el equilibrio que busquéis entre mar, montaña y servicios.</p></article>
+
+      <section className="guide-stays" id="dormir">
+        <div className="guide-section-heading">
+          <div><span className="guide-section-no">02 / DÓNDE DORMIR</span><h2>Dos bases bien elegidas hacen mejor el viaje.</h2></div>
+          <p>La ubicación importa, pero en una escapada en pareja el alojamiento también puede ser parte del plan. Estas opciones responden a estilos diferentes; comprobad siempre disponibilidad, servicios y condiciones antes de reservar.</p>
         </div>
-        <div className="planning-tip"><b>Un consejo importante</b><p>En temporada alta, revisad con antelación las condiciones de acceso a los Lagos de Covadonga y las opciones de transporte. La regulación puede variar según las fechas.</p></div>
+        {accommodation.map((base, index) => (
+          <div className="guide-base" key={base.area}>
+            <div className="guide-base-heading">
+              <span>{base.area}</span>
+              <h3>{base.title}</h3>
+              <p>{base.text}</p>
+            </div>
+            <div className="guide-stay-list">
+              {base.options.map((option, optionIndex) => (
+                <article className="guide-stay" key={option.name}>
+                  <span className="guide-stay-number">0{optionIndex + 1}</span>
+                  <div><h4>{option.name}</h4><p>{option.detail}</p></div>
+                  <a href={option.url} target="_blank" rel="noopener noreferrer">Web oficial ↗</a>
+                </article>
+              ))}
+            </div>
+          </div>
+        ))}
       </section>
-      <section className="article-end"><span className="mini-kicker">SEGUID PREPARANDO EL VIAJE</span><h2>Asturias no se acaba en cuatro días. <em>Y esa es parte de su encanto.</em></h2><Link className="button-primary" href="/">Volver a la guía <span>↗</span></Link></section>
-      <footer className="site-footer"><Link className="wordmark footer-wordmark" href="/"><span className="wordmark-main">asturias<span className="wordmark-dot">.</span></span><span className="wordmark-sub">en pareja</span></Link><p>Una guía para descubrir Asturias juntos.</p><div className="footer-links"><Link href="/">Inicio</Link><a href="#ruta">Volver arriba ↑</a></div><span className="footer-small">© {new Date().getFullYear()} Asturias en pareja</span></footer>
+
+      <section className="guide-extras" id="planes-extra">
+        <div className="guide-section-heading">
+          <div><span className="guide-section-no">03 / SI QUERÉIS SALIR DE LO HABITUAL</span><h2>Cuatro ideas para cambiar el guion.</h2></div>
+          <p>No hace falta añadirlas todas a la ruta. Elegid una según vuestros intereses, la época del año y el tiempo que tengáis.</p>
+        </div>
+        <div className="guide-extra-list">
+          <article><span>01 · HISTORIA Y PAISAJE</span><h3>La Campa Torres, en Gijón</h3><p>Un recinto fortificado marítimo con restos arqueológicos y vistas sobre la costa. Es una alternativa cultural al recorrido más habitual por el centro de Gijón y la entrada es gratuita.</p><a href="https://www.turismoasturias.es/descubre/cultura/museos-y-espacios-culturales/castros-y-espacios-arqueologicos/parque-arqueologico-natural-de-la-campa-torres" target="_blank" rel="noopener noreferrer">Consultar horarios oficiales ↗</a></article>
+          <article><span>02 · CULTURA SIDRERA</span><h3>El túnel de la sidra de Casa Trabanco</h3><p>Una visita que une la elaboración de sidra, las pomaradas de Lavandera y un antiguo túnel ferroviario reutilizado como bodega. Requiere reserva y la visita ampliada incluye desniveles y escaleras.</p><a href="https://www.sidratrabanco.com/sidra-turismo" target="_blank" rel="noopener noreferrer">Ver visitas y horarios ↗</a></article>
+          <article><span>03 · COSTA Y GEOLOGÍA</span><h3>Los Bufones de Pría</h3><p>El agua y el aire salen a presión por las chimeneas naturales cuando el mar golpea con fuerza. El espectáculo depende del estado de la mar: no es una atracción que pueda garantizarse cualquier día.</p><a href="https://www.turismoasturias.es/descubre/naturaleza/otros-espacios/bufones/bufones-de-pria" target="_blank" rel="noopener noreferrer">Cómo llegar y qué tener en cuenta ↗</a></article>
+          <article><span>04 · ARTE PALEOLÍTICO</span><h3>La cueva de Tito Bustillo</h3><p>Una visita guiada de aforo muy limitado para conocer uno de los grandes conjuntos de arte rupestre paleolítico. La cueva abre solo durante una parte del año y exige reservar con antelación.</p><a href="https://www.centrotitobustillo.com/es/visita-la-cueva-de-tito-bustillo" target="_blank" rel="noopener noreferrer">Consultar temporada y entradas ↗</a></article>
+        </div>
+      </section>
+
+      <section className="guide-advice" id="consejos">
+        <div className="guide-section-heading">
+          <div><span className="guide-section-no">04 / ORGANIZACIÓN PRÁCTICA</span><h2>Lo que conviene decidir antes de arrancar.</h2></div>
+          <p>Pequeñas decisiones que evitan perder tiempo y ayudan a que el viaje salga mejor.</p>
+        </div>
+        <div className="guide-advice-grid">
+          <article><h3>¿Hace falta coche?</h3><p>Para esta ruta, sí es la opción más cómoda. Permite combinar ciudades, playas, alojamientos rurales y visitas fuera de los núcleos urbanos. En Oviedo y Gijón podéis dejarlo aparcado durante los paseos por el centro.</p></article>
+          <article><h3>¿Cuándo hacerla?</h3><p>Primavera y comienzos de otoño suelen permitir combinar costa y montaña con menos presión que en los momentos de mayor afluencia. En verano hay más servicios, pero también más tráfico, reservas y regulación de accesos.</p></article>
+          <article><h3>¿Y si llueve?</h3><p>Priorizad Oviedo, el Centro de Arte Rupestre, la visita a un llagar y una comida reservada. Dejad las playas, los acantilados y los Lagos para la ventana meteorológica más favorable. No forcéis una visita de costa con mala mar.</p></article>
+          <article><h3>¿Se puede hacer sin cambiar de hotel?</h3><p>Sí, pero no es la opción más cómoda. Mantener una sola base en Oviedo o en el oriente añade desplazamientos. Las dos bases propuestas equilibran mejor el recorrido y evitan hacer maletas cada mañana.</p></article>
+        </div>
+        <div className="guide-warning">
+          <strong>Importante: Lagos de Covadonga</strong>
+          <p>El acceso de vehículos particulares se restringe en determinados periodos y puede haber regulaciones adicionales por afluencia. Consultad el <a href="https://www.turismoasturias.es/organiza-tu-viaje/como-llegar/acceso-a-lagos" target="_blank" rel="noopener noreferrer">plan oficial de acceso a los Lagos</a> antes de salir. No planifiquéis la jornada basándoos en información de años anteriores.</p>
+        </div>
+      </section>
+
+      <section className="guide-faq">
+        <span className="guide-section-no">05 / DUDAS FRECUENTES</span>
+        <h2>Antes de organizar cuatro días en Asturias en pareja</h2>
+        <details><summary>¿Es suficiente con cuatro días para conocer Asturias?</summary><p>Son suficientes para una primera ruta por el centro y el oriente, pero no para conocer toda la región. Esta propuesta deja fuera el occidente, los Oscos y muchas zonas de montaña para evitar un recorrido demasiado ambicioso.</p></details>
+        <details><summary>¿Dónde es mejor alojarse: Oviedo, Gijón o Ribadesella?</summary><p>Para este itinerario, Oviedo funciona como primera base por su posición central y Ribadesella o Llanes como segunda base para explorar el oriente. Gijón se visita durante el día sin necesidad de cambiar allí de alojamiento.</p></details>
+        <details><summary>¿Qué planes son más especiales para hacer en pareja?</summary><p>Depende de vuestros gustos: una visita a un llagar, una comida en un restaurante de producto, dormir en un glamping o recorrer una playa protegida son experiencias distintas. Lo importante es escoger una o dos y dejar tiempo para disfrutarlas.</p></details>
+        <details><summary>¿Hay que reservar restaurantes y actividades?</summary><p>Conviene reservar las experiencias con aforo limitado, como Tito Bustillo y las visitas a llagares, además de los restaurantes que queráis convertir en una comida especial. Revisad horarios y condiciones directamente con cada establecimiento.</p></details>
+      </section>
+
+      <section className="guide-end">
+        <p>ASTURIAS EN PAREJA · GUÍA DE VIAJE</p>
+        <h2>Cuatro días son el principio. Dejad algo pendiente para volver.</h2>
+        <Link href="/">Volver a Asturias en pareja <span>↗</span></Link>
+      </section>
+
+      <footer className="site-footer">
+        <Link className="wordmark footer-wordmark" href="/">
+          <span className="wordmark-main">asturias<span className="wordmark-dot">.</span></span>
+          <span className="wordmark-sub">en pareja</span>
+        </Link>
+        <p>Una guía para descubrir Asturias juntos.</p>
+        <div className="footer-links"><Link href="/">Inicio</Link><a href="#itinerario">Volver al itinerario ↑</a></div>
+        <span className="footer-small">© {new Date().getFullYear()} Asturias en pareja</span>
+      </footer>
     </main>
   );
 }
