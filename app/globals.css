@@ -263,7 +263,7 @@ a { color: inherit; text-decoration: none; }
 .guide-hero { width:min(1220px,calc(100% - 112px)); margin:auto; padding:34px 0 62px; }
 .guide-breadcrumb { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:44px; color:#817a72; font-size:10px; }
 .guide-breadcrumb a { color:#773f48; }
-.guide-hero-grid { display:grid; grid-template-columns:minmax(0,1.65fr) minmax(240px,.65fr); gap:8%; align-items:end; }
+.guide-hero-grid { display:grid; grid-template-columns:minmax(0,1.65fr) minmax(240px,.65fr); gap:8%; align-items:flex-end; }
 .guide-kicker,.guide-section-no { display:block; margin:0 0 20px; color:#773f48; font-size:9px; font-weight:700; letter-spacing:1.8px; text-transform:uppercase; }
 .guide-hero h1 { max-width:900px; margin:0; font:700 clamp(46px,6.2vw,78px)/1.01 var(--sans); letter-spacing:-3.2px; }
 .guide-deck { max-width:760px; margin:26px 0 30px; color:#625d57; font-size:16px; line-height:1.8; }
