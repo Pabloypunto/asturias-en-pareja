@@ -31,10 +31,13 @@ export default function CookieConsent() {
   }, []);
 
   function saveConsent(next: Consent) {
+    if (consent?.analytics && !next.analytics) {
+      window.dispatchEvent(new CustomEvent("analytics-consent-revoked"));
+    }
     try {
       window.localStorage.setItem(CONSENT_KEY, JSON.stringify(next));
     } catch {
-      // If storage is unavailable, the current choice still applies for this visit.
+      // The current choice still applies for this visit if storage is unavailable.
     }
     setConsent(next);
     setAnalyticsChoice(next.analytics);
@@ -46,18 +49,19 @@ export default function CookieConsent() {
   return (
     <>
       {consent?.analytics && (
-        <>
-          <Script
-            src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`}
-            strategy="afterInteractive"
-          />
-          <Script id="ga4-consent-init" strategy="afterInteractive">
-            {`window.dataLayer = window.dataLayer || [];
+        <Script id="ga4-loader" strategy="afterInteractive">
+          {`window.dataLayer = window.dataLayer || [];
 function gtag(){window.dataLayer.push(arguments);}
 gtag('js', new Date());
-gtag('config', '${GA_ID}');`}
-          </Script>
-        </>
+gtag('config', '${GA_ID}');
+var gaScript = document.createElement('script');
+gaScript.async = true;
+gaScript.src = 'https://www.googletagmanager.com/gtag/js?id=${GA_ID}';
+document.head.appendChild(gaScript);
+window.addEventListener('analytics-consent-revoked', function () {
+  gtag('consent', 'update', { analytics_storage: 'denied' });
+});`}
+        </Script>
       )}
 
       {!consent && (
@@ -65,7 +69,7 @@ gtag('config', '${GA_ID}');`}
           <div className="cookie-notice-copy">
             <span className="cookie-kicker">TU PRIVACIDAD</span>
             <h2>Una cosa antes de seguir.</h2>
-            <p>Utilizamos cookies necesarias para el funcionamiento de la web y, si nos das permiso, cookies analíticas de Google Analytics para entender cómo se utiliza esta guía. Puedes aceptar, rechazarlas o elegir tus preferencias.</p>
+            <p>Utilizamos almacenamiento necesario para recordar tus preferencias y, si nos das permiso, cookies analíticas de Google Analytics para entender cómo se utiliza esta guía. Puedes aceptar, rechazarlas o elegir tus preferencias.</p>
             <a href="/politica-de-cookies/">Más información sobre las cookies</a>
           </div>
           <div className="cookie-actions">
@@ -87,9 +91,9 @@ gtag('config', '${GA_ID}');`}
           <section className="cookie-modal" role="dialog" aria-modal="true" aria-labelledby="cookie-modal-title">
             <span className="cookie-kicker">ASTURIAS EN PAREJA</span>
             <h2 id="cookie-modal-title">Preferencias de cookies</h2>
-            <p>Las cookies necesarias permiten que la web funcione. Las analíticas nos ayudan a conocer, de forma agregada, cómo se consulta el contenido.</p>
+            <p>Las preferencias necesarias permiten recordar tu elección. Las analíticas ayudan a conocer, de forma agregada, cómo se consulta el contenido.</p>
             <div className="cookie-preference-row">
-              <div><strong>Necesarias</strong><small>Imprescindibles para el funcionamiento de la web.</small></div>
+              <div><strong>Necesarias</strong><small>Recuerdan tu decisión sobre las cookies.</small></div>
               <span className="cookie-always-on">Siempre activas</span>
             </div>
             <label className="cookie-preference-row cookie-toggle-row">
