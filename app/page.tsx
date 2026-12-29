@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 const itinerary = [
   {
     number: "01",
@@ -23,10 +25,10 @@ export default function Home() {
   return (
     <main>
       <header className="site-header">
-        <a className="wordmark" href="/" aria-label="Asturias en pareja, inicio">
+        <Link className="wordmark" href="/" aria-label="Asturias en pareja, inicio">
           <span className="wordmark-main">asturias</span>
           <span className="wordmark-sub">en pareja</span>
-        </a>
+        </Link>
         <nav className="main-nav" aria-label="Navegación principal">
           <a href="#itinerarios">Itinerarios</a>
           <a href="#inspiracion">Inspiración</a>
@@ -110,10 +112,10 @@ export default function Home() {
       </section>
 
       <footer className="site-footer">
-        <a className="wordmark wordmark-footer" href="/">
+        <Link className="wordmark wordmark-footer" href="/">
           <span className="wordmark-main">asturias</span>
           <span className="wordmark-sub">en pareja</span>
-        </a>
+        </Link>
         <p>Una forma de descubrir Asturias juntos.</p>
         <span className="footer-small">© {new Date().getFullYear()} Asturias en pareja</span>
       </footer>
