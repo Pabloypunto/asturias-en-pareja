@@ -1,8 +1,10 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata = {
+export const metadata: Metadata = {
   title: "Política de cookies",
   description: "Información sobre las cookies necesarias y analíticas utilizadas en Asturias en pareja.",
+  alternates: { canonical: "/politica-de-cookies/" },
 };
 
 export default function PoliticaCookiesPage() {
