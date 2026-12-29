@@ -1,5 +1,7 @@
 import Link from "next/link";
 
+const siteUrl = "https://asturias-en-pareja.netlify.app";
+
 const routeNotes = [
   {
     number: "01",
@@ -30,13 +32,13 @@ const routeNotes = [
 const homeStructuredData = {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "@id": `${site}/#webpage`,
-  url: site,
+  "@id": `${siteUrl}/#webpage`,
+  url: siteUrl,
   name: "Asturias en pareja | Rutas, escapadas y planes para dos",
   description:
     "Descubrid Asturias en pareja con rutas, escapadas e ideas para organizar vuestro viaje a vuestro ritmo.",
-  isPartOf: { "@id": `${site}/#website` },
-  about: { "@id": `${site}/#organization` },
+  isPartOf: { "@id": `${siteUrl}/#website` },
+  about: { "@id": `${siteUrl}/#organization` },
   inLanguage: "es-ES",
 };
 
