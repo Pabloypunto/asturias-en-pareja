@@ -48,15 +48,6 @@ const structuredData = {
       inLanguage: "es-ES",
       publisher: { "@id": `${siteUrl}/#organization` },
     },
-    {
-      "@type": "WebPage",
-      "@id": `${siteUrl}/#webpage`,
-      url: siteUrl,
-      name: "Asturias en pareja | Rutas, escapadas y planes para dos",
-      isPartOf: { "@id": `${siteUrl}/#website` },
-      about: { "@id": `${siteUrl}/#organization` },
-      inLanguage: "es-ES",
-    },
   ],
 };
 
