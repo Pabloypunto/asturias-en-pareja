@@ -111,9 +111,13 @@ export default function Home() {
                 <h3>{route.title}</h3>
                 <p>{route.detail}</p>
               </div>
-              <Link className="ledger-action" href={route.href}>
-                {route.action}<span>↗</span>
-              </Link>
+              {route.href.startsWith("#") ? (
+                <span className="ledger-action ledger-action-disabled">En preparación</span>
+              ) : (
+                <Link className="ledger-action" href={route.href}>
+                  {route.action}<span>↗</span>
+                </Link>
+              )}
               <span className="ledger-hover-mark" aria-hidden="true">+</span>
             </article>
           ))}
