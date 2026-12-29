@@ -1,116 +1,171 @@
 import Link from "next/link";
 
-const pillars = [
-  { number: "01", title: "Rutas con sentido", text: "Itinerarios realistas, con distancias razonables y tiempo para disfrutar de cada lugar.", href: "/4-dias-en-asturias-en-pareja/", label: "Ver la ruta de 4 días" },
-  { number: "02", title: "Escapadas que encajan", text: "Ideas para una pausa de fin de semana, una ocasión especial o unos días lejos de la rutina." },
-  { number: "03", title: "Asturias a vuestro ritmo", text: "Costa, pueblos, naturaleza y ciudades: elegid el tipo de viaje que os apetece compartir." },
+const routeNotes = [
+  {
+    number: "01",
+    title: "Cuatro días por Asturias",
+    area: "CENTRO → ORIENTE",
+    detail: "Oviedo, Gijón, la costa de Ribadesella y los Picos de Europa. Una primera ruta con restaurantes, alojamientos y planes seleccionados.",
+    href: "/4-dias-en-asturias-en-pareja/",
+    action: "Leer la ruta",
+  },
+  {
+    number: "02",
+    title: "Escapadas de fin de semana",
+    area: "DOS DÍAS, BIEN APROVECHADOS",
+    detail: "Una base, un recorrido asumible y tiempo para disfrutar del lugar al que habéis venido.",
+    href: "#proximamente",
+    action: "Próximamente",
+  },
+  {
+    number: "03",
+    title: "Planes para compartir",
+    area: "EXPERIENCIAS Y LUGARES",
+    detail: "Pequeños descubrimientos, mesas que merecen el viaje y actividades que se salen un poco de lo previsto.",
+    href: "#proximamente",
+    action: "Próximamente",
+  },
 ];
 
 export default function Home() {
   return (
-    <main>
-      <header className="site-header">
+    <main className="home-page">
+      <header className="site-header home-header">
         <Link className="wordmark" href="/" aria-label="Asturias en pareja, inicio">
           <span className="wordmark-main">asturias<span className="wordmark-dot">.</span></span>
           <span className="wordmark-sub">en pareja</span>
         </Link>
         <nav className="main-nav" aria-label="Navegación principal">
-          <a href="#viajar">Cómo viajar</a>
           <a href="#rutas">Rutas</a>
-          <a href="#filosofia">La guía</a>
+          <a href="#manera-de-viajar">La mirada</a>
+          <a href="#cuaderno">Cuaderno</a>
         </nav>
-        <span className="header-note">NORTE · ESPAÑA</span>
+        <span className="header-note">GUÍA INDEPENDIENTE · ASTURIAS</span>
       </header>
 
-      <section className="hero">
-        <div className="hero-copy">
-          <p className="eyebrow"><span className="eyebrow-mark" /> Una guía para viajar de dos</p>
-          <h1>Asturias en pareja: <em>el viaje</em> también es parte del destino.</h1>
-          <p className="hero-intro">
-            Rutas, escapadas e ideas para descubrir Asturias juntos. Sin intentar verlo todo.
-            Con buenos planes, decisiones prácticas y tiempo para disfrutar.
-          </p>
-          <div className="hero-actions">
-            <Link className="button-primary" href="/4-dias-en-asturias-en-pareja/">Preparad vuestro viaje <span>↗</span></Link>
-            <a className="quiet-link" href="#viajar">Descubrid la guía <span>↓</span></a>
+      <section className="home-opening">
+        <div className="home-opening-topline">
+          <span>UNA GUÍA PARA DOS</span>
+          <span>43° 21&apos; N — 5° 51&apos; O</span>
+        </div>
+        <div className="home-opening-grid">
+          <div className="home-title-column">
+            <p className="home-overline"><span /> VIAJAR JUNTOS, PERO A VUESTRO MODO</p>
+            <h1>Asturias <span>en pareja</span></h1>
+            <p className="home-lead">
+              Rutas con sentido, alojamientos con personalidad y planes que merecen un hueco en el viaje.
+              Una guía para descubrir Asturias juntos, sin intentar verlo todo.
+            </p>
+            <div className="home-primary-actions">
+              <Link className="home-main-link" href="/4-dias-en-asturias-en-pareja/">
+                Empezar por una ruta <span>↗</span>
+              </Link>
+              <a className="home-secondary-link" href="#rutas">Explorar la guía <span>↓</span></a>
+            </div>
           </div>
-          <div className="hero-footnote"><span>01 / 04</span><span>Una manera distinta de recorrer Asturias</span></div>
+          <aside className="home-field-index" aria-label="La guía en tres ideas">
+            <div className="field-index-top"><span>NOTAS DE VIAJE</span><span>N.º 001</span></div>
+            <div className="field-index-main">
+              <span className="field-index-big">2</span>
+              <div><strong>Personas</strong><small>Una forma compartida de descubrir.</small></div>
+            </div>
+            <div className="field-index-rule"><span /></div>
+            <div className="field-index-bottom">
+              <div><strong>Asturias</strong><small>Un territorio para recorrer sin prisa.</small></div>
+              <span className="field-index-coast">COSTA<br />Y MONTAÑA</span>
+            </div>
+            <span className="field-index-side">CUADERNO DE CAMPO · 2026</span>
+          </aside>
         </div>
-        <div className="hero-composition" aria-hidden="true">
-          <div className="orbit orbit-one" />
-          <div className="orbit orbit-two" />
-          <div className="sun-disc" />
-          <div className="landform landform-back" />
-          <div className="landform landform-mid" />
-          <div className="landform landform-front" />
-          <div className="waterline waterline-one" />
-          <div className="waterline waterline-two" />
-          <span className="composition-word composition-top">mar</span>
-          <span className="composition-word composition-bottom">montaña</span>
-          <span className="composition-index">43° 21&apos; N · 5° 51&apos; O</span>
-          <span className="composition-stamp">ASTURIAS<br />PARA DOS</span>
+        <div className="home-opening-foot">
+          <span>RUTAS · ALOJAMIENTOS · GASTRONOMÍA · EXPERIENCIAS</span>
+          <span>HECHO PARA VIAJAR MEJOR</span>
         </div>
-        <div className="hero-side-label">VIAJAR · COMPARTIR · DESCUBRIR</div>
       </section>
 
-      <section className="intro-ribbon" id="viajar">
-        <span className="ribbon-kicker">NO ES SOLO UNA ESCAPADA ROMÁNTICA</span>
-        <p>Es tener ganas de conocer un lugar juntos. De perderse un poco, elegir bien la próxima parada y volver con historias que son de los dos.</p>
-        <span className="ribbon-flower" aria-hidden="true">✳</span>
-      </section>
-
-      <section className="section routes-section" id="rutas">
-        <div className="section-topline"><span>01 — EMPEZAD POR AQUÍ</span><span>IDEAS PARA ORGANIZAR EL VIAJE</span></div>
-        <div className="section-heading">
-          <h2>Un lugar para cada plan.<br /><em>Una ruta para cada tiempo.</em></h2>
-          <p>No hay una única forma de conocer Asturias. Lo importante es elegir un recorrido que encaje con los días que tenéis y con la manera en que os gusta viajar.</p>
+      <section className="home-manifesto" id="manera-de-viajar">
+        <div className="manifesto-index">01 / LA MIRADA</div>
+        <div className="manifesto-copy">
+          <h2>No queremos enseñaros toda Asturias. Queremos ayudaros a elegir <span>bien qué vivir.</span></h2>
+          <p>Un buen viaje no se mide por el número de lugares visitados. Se recuerda por una comida que alargasteis, una carretera que no esperabais, una playa en la que os quedasteis más de la cuenta o un alojamiento al que apetece volver.</p>
         </div>
-        <Link href="/4-dias-en-asturias-en-pareja/" className="route-feature">
-          <div className="route-feature-number">GUÍA 01 <span>·</span> 4 DÍAS</div>
-          <div className="route-feature-body">
-            <span className="mini-kicker">LA PRIMERA RUTA</span>
-            <h3>Qué ver en Asturias en 4 días: una ruta para disfrutar en pareja</h3>
-            <p>Una primera aproximación a la región, combinando ciudades, costa y paisaje interior. Con una propuesta de recorrido y consejos para decidir dónde dormir.</p>
-            <span className="feature-cta">Descubrir el itinerario <b>↗</b></span>
-          </div>
-          <div className="route-feature-art" aria-hidden="true">
-            <div className="route-art-circle" />
-            <div className="route-art-line" />
-            <span className="route-art-label">CUATRO DÍAS<br />MUCHOS RECUERDOS</span>
-            <span className="route-art-number">04</span>
-          </div>
-        </Link>
+        <div className="manifesto-signature">MENOS CHECKLIST.<br />MÁS VIAJE.</div>
       </section>
 
-      <section className="section pillars-section" id="filosofia">
-        <div className="section-topline"><span>02 — NUESTRA FORMA DE ENTENDER EL VIAJE</span><span>MENOS PRISA, MEJORES DECISIONES</span></div>
-        <div className="pillars-grid">
-          {pillars.map((item) => (
-            <article className="pillar-card" key={item.number}>
-              <span className="pillar-number">{item.number}</span>
-              <span className="pillar-symbol" aria-hidden="true">{item.number === "01" ? "↗" : item.number === "02" ? "♡" : "⌁"}</span>
-              <h3>{item.title}</h3>
-              <p>{item.text}</p>
-              {item.href ? <Link href={item.href}>{item.label} <span>↗</span></Link> : <span className="pillar-note">Ideas para elegir vuestro propio recorrido</span>}
+      <section className="home-routes" id="rutas">
+        <div className="home-section-heading">
+          <div>
+            <span className="home-section-kicker">02 / EMPEZAD A PLANEAR</span>
+            <h2>El viaje empieza<br />con una buena elección.</h2>
+          </div>
+          <p>Guías pensadas para tomar decisiones: qué merece la pena, cómo ordenar las paradas, dónde comer y qué alojamiento encaja con vuestro plan.</p>
+        </div>
+
+        <div className="home-route-ledger">
+          <div className="ledger-heading"><span>CUADERNO DE RUTAS</span><span>SELECCIÓN EDITORIAL</span></div>
+          {routeNotes.map((route) => (
+            <article className={route.number === "01" ? "ledger-row ledger-row-featured" : "ledger-row"} key={route.number}>
+              <span className="ledger-number">{route.number}</span>
+              <div className="ledger-title-block">
+                <span className="ledger-area">{route.area}</span>
+                <h3>{route.title}</h3>
+                <p>{route.detail}</p>
+              </div>
+              <Link className="ledger-action" href={route.href}>
+                {route.action}<span>↗</span>
+              </Link>
+              <span className="ledger-hover-mark" aria-hidden="true">+</span>
             </article>
           ))}
         </div>
       </section>
 
-      <section className="closing-note">
-        <span className="closing-asterisk" aria-hidden="true">✳</span>
-        <p className="mini-kicker">ASTURIAS SE DESCUBRE MEJOR SIN PRISAS</p>
-        <h2>El mejor plan es el que os deja espacio para <em>disfrutarlo.</em></h2>
-        <Link className="button-light" href="/4-dias-en-asturias-en-pareja/">Empezar por la ruta de 4 días <span>↗</span></Link>
+      <section className="home-special" id="cuaderno">
+        <div className="special-topline"><span>03 / UNA RUTA, DE UN VISTAZO</span><span>GUÍA 001</span></div>
+        <div className="special-layout">
+          <div className="special-heading">
+            <span className="special-label">LA PRIMERA PROPUESTA</span>
+            <h2>Cuatro días.<br /><span>Dos bases.</span><br />Mucho por descubrir.</h2>
+            <p>Una ruta que avanza desde el centro hasta el oriente de Asturias. Sin cambiar de alojamiento cada noche y con tiempo para combinar imprescindibles y descubrimientos menos obvios.</p>
+            <Link href="/4-dias-en-asturias-en-pareja/" className="special-link">Ver itinerario completo <span>↗</span></Link>
+          </div>
+          <div className="special-route" aria-label="Recorrido de la ruta de cuatro días">
+            <div className="special-route-line"><span className="route-line-progress" /></div>
+            <div className="special-stop"><span className="stop-dot">01</span><div><strong>Oviedo</strong><small>Casco histórico y Naranco</small></div><span className="stop-tag">DÍA 1</span></div>
+            <div className="special-stop"><span className="stop-dot">02</span><div><strong>Gijón y Lavandera</strong><small>Mar y cultura sidrera</small></div><span className="stop-tag">DÍA 2</span></div>
+            <div className="special-stop"><span className="stop-dot">03</span><div><strong>Ribadesella</strong><small>Cueva, costa y paisaje protegido</small></div><span className="stop-tag">DÍA 3</span></div>
+            <div className="special-stop"><span className="stop-dot">04</span><div><strong>Cangas de Onís</strong><small>Covadonga y Picos de Europa</small></div><span className="stop-tag">DÍA 4</span></div>
+            <div className="special-route-foot"><span>OVIEDO → ORIENTE</span><span>RUTA EN COCHE</span></div>
+          </div>
+        </div>
       </section>
 
-      <footer className="site-footer">
+      <section className="home-principles">
+        <div className="principles-heading">
+          <span className="home-section-kicker">04 / CÓMO ESTÁ HECHA ESTA GUÍA</span>
+          <h2>Información para disfrutar. No para acumular pestañas.</h2>
+        </div>
+        <div className="principle-list">
+          <article><span>01</span><div><h3>Recomendaciones concretas</h3><p>Restaurantes, alojamientos, playas, visitas y actividades con un motivo para estar en la guía.</p></div></article>
+          <article><span>02</span><div><h3>Ritmos que tienen sentido</h3><p>Distancias razonables, alternativas por tiempo y propuestas que no convierten cada día en una carrera.</p></div></article>
+          <article><span>03</span><div><h3>Una mirada para dos</h3><p>Ideas para compartir, desde una experiencia especial hasta un paseo sencillo que merece la pena.</p></div></article>
+        </div>
+      </section>
+
+      <section className="home-closing">
+        <span className="closing-coordinate">43° 21&apos; N · 5° 51&apos; O</span>
+        <p>ASTURIAS EN PAREJA</p>
+        <h2>Elegid el camino.<br />Lo demás, que os sorprenda.</h2>
+        <Link href="/4-dias-en-asturias-en-pareja/">Descubrir la ruta de cuatro días <span>↗</span></Link>
+      </section>
+
+      <footer className="site-footer home-footer">
         <Link className="wordmark footer-wordmark" href="/">
           <span className="wordmark-main">asturias<span className="wordmark-dot">.</span></span>
           <span className="wordmark-sub">en pareja</span>
         </Link>
         <p>Una guía para descubrir Asturias juntos.</p>
-        <div className="footer-links"><Link href="/4-dias-en-asturias-en-pareja/">Itinerario de 4 días</Link><a href="#viajar">La guía</a></div>
+        <div className="footer-links"><Link href="/4-dias-en-asturias-en-pareja/">Ruta de cuatro días</Link><a href="#manera-de-viajar">La mirada</a></div>
         <span className="footer-small">© {new Date().getFullYear()} Asturias en pareja</span>
       </footer>
     </main>
