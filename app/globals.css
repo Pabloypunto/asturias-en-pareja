@@ -770,3 +770,8 @@ a { color: inherit; text-decoration: none; }
 @media(prefers-reduced-motion:reduce) {
   .guide-page *, .guide-page *:before, .guide-page *:after { scroll-behavior:auto !important; transition-duration:.01ms !important; animation-duration:.01ms !important; animation-iteration-count:1 !important; }
 }
+
+@media(max-width:600px) {
+  .guide-page .main-nav a:nth-child(-n+2) { display:none; }
+  .guide-page .main-nav { gap:13px; font-size:9px; }
+}
