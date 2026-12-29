@@ -47,7 +47,7 @@ export default function Home() {
           <div className="waterline waterline-two" />
           <span className="composition-word composition-top">mar</span>
           <span className="composition-word composition-bottom">montaña</span>
-          <span className="composition-index">43° 21' N · 5° 51' O</span>
+          <span className="composition-index">43° 21&apos; N · 5° 51&apos; O</span>
           <span className="composition-stamp">ASTURIAS<br />PARA DOS</span>
         </div>
         <div className="hero-side-label">VIAJAR · COMPARTIR · DESCUBRIR</div>
