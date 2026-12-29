@@ -1,11 +1,39 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 
+const siteUrl = "https://asturias-en-pareja.netlify.app";
+const articleStructuredData = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "@id": `${siteUrl}/4-dias-en-asturias-en-pareja/#article`,
+  headline: "Asturias en pareja en 4 días: qué ver y cómo organizar la ruta",
+  description:
+    "Una ruta de 4 días por Asturias en pareja con visitas concretas, playas, restaurantes, experiencias sidreras y alojamientos con personalidad. Del centro al oriente.",
+  inLanguage: "es-ES",
+  mainEntityOfPage: {
+    "@type": "WebPage",
+    "@id": `${siteUrl}/4-dias-en-asturias-en-pareja/`,
+  },
+  publisher: {
+    "@type": "Organization",
+    "@id": `${siteUrl}/#organization`,
+    name: "Asturias en pareja",
+    url: siteUrl,
+  },
+};
+
 export const metadata: Metadata = {
   title: "Asturias en pareja en 4 días: qué ver y cómo organizar la ruta",
   description:
     "Una ruta de 4 días por Asturias en pareja con visitas concretas, playas, restaurantes, experiencias sidreras y alojamientos con personalidad. Del centro al oriente.",
   alternates: { canonical: "/4-dias-en-asturias-en-pareja/" },
+  openGraph: {
+    type: "article",
+    url: "/4-dias-en-asturias-en-pareja/",
+    title: "Asturias en pareja en 4 días: qué ver y cómo organizar la ruta",
+    description:
+      "Una ruta de 4 días por Asturias en pareja con visitas concretas, playas, restaurantes, experiencias sidreras y alojamientos con personalidad. Del centro al oriente.",
+  },
 };
 
 const days = [
