@@ -191,7 +191,8 @@ const accommodation = [
 
 export default function FourDaysPage() {
   return (
-    <main className="guide-page">\n      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleStructuredData).replace(/</g, "\\\\u003c") }} />
+    <main className="guide-page">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleStructuredData).replace(/</g, String.fromCharCode(92) + "u003c") }} />
       <header className="site-header">
         <Link className="wordmark" href="/" aria-label="Asturias en pareja, inicio">
           <span className="wordmark-main">asturias<span className="wordmark-dot">.</span></span>
