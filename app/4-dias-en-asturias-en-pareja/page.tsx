@@ -129,12 +129,12 @@ const accommodation = [
         name: "Castillo del Bosque La Zoreda",
         detail:
           "Una estancia de carácter señorial en un entorno arbolado a las afueras de Oviedo. Tiene sentido si buscáis una noche especial y os movéis en coche.",
-        url: "https://www.lazoreda.com/",
+        url: "https://www.castillodelbosquelazoreda.com/",
       },
     ],
   },
   {
-    area: "Segunda base · noches 3 y 4",
+    area: "Segunda base · tercera noche (y una noche extra si ampliáis el viaje)",
     title: "Oriente: elegir entre dormir bajo las estrellas o en una casona rural",
     text:
       "Para esta parte de la ruta, buscad una base entre Ribadesella y Llanes. Así tendréis a mano la costa oriental y podréis salir hacia Cangas de Onís sin cruzar Asturias de un extremo a otro.",
