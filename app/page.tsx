@@ -2,8 +2,8 @@ import Link from "next/link";
 
 const pillars = [
   { number: "01", title: "Rutas con sentido", text: "Itinerarios realistas, con distancias razonables y tiempo para disfrutar de cada lugar.", href: "/4-dias-en-asturias-en-pareja/", label: "Ver la ruta de 4 días" },
-  { number: "02", title: "Escapadas que encajan", text: "Ideas para una pausa de fin de semana, una ocasión especial o unos días lejos de la rutina.", href: "/4-dias-en-asturias-en-pareja/", label: "Inspiraros para viajar" },
-  { number: "03", title: "Asturias a vuestro ritmo", text: "Costa, pueblos, naturaleza y ciudades: elegid el tipo de viaje que os apetece compartir.", href: "/4-dias-en-asturias-en-pareja/", label: "Empezar a planificar" },
+  { number: "02", title: "Escapadas que encajan", text: "Ideas para una pausa de fin de semana, una ocasión especial o unos días lejos de la rutina." },
+  { number: "03", title: "Asturias a vuestro ritmo", text: "Costa, pueblos, naturaleza y ciudades: elegid el tipo de viaje que os apetece compartir." },
 ];
 
 export default function Home() {
@@ -91,7 +91,7 @@ export default function Home() {
               <span className="pillar-symbol" aria-hidden="true">{item.number === "01" ? "↗" : item.number === "02" ? "♡" : "⌁"}</span>
               <h3>{item.title}</h3>
               <p>{item.text}</p>
-              <Link href={item.href}>{item.label} <span>↗</span></Link>
+              {item.href ? <Link href={item.href}>{item.label} <span>↗</span></Link> : <span className="pillar-note">Ideas para elegir vuestro propio recorrido</span>}
             </article>
           ))}
         </div>
