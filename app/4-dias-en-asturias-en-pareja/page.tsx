@@ -31,7 +31,7 @@ export default function FourDaysPage() {
         <div className="article-art" aria-hidden="true"><div className="article-art-sun" /><div className="article-art-hill one" /><div className="article-art-hill two" /><div className="article-art-hill three" /><span>DEL CENTRO AL ORIENTE</span></div>
       </section>
       <section className="article-intro" id="ruta">
-        <div><span className="article-section-number">01 / EL RECORRIDO</span><h2>Una primera ruta para conocer <em>varias Ast urias</em>.</h2></div>
+        <div><span className="article-section-number">01 / EL RECORRIDO</span><h2>Una primera ruta para conocer <em>varios paisajes asturianos</em>.</h2></div>
         <div><p>Esta propuesta combina Oviedo y Gijón con una aproximación a la costa oriental y al entorno de los Picos de Europa. Está pensada para quienes viajan en coche y quieren conocer lugares diferentes sin cambiar de alojamiento cada noche.</p><p>El recorrido es orientativo: ajustad las paradas al tiempo disponible, la meteorología y vuestro punto de llegada. Si preferís un viaje más pausado, es mejor quitar una visita que pasar el día mirando el reloj.</p></div>
       </section>
       <section className="day-list">
