@@ -27,9 +27,22 @@ const routeNotes = [
   },
 ];
 
+const homeStructuredData = {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": `${site}/#webpage`,
+  url: site,
+  name: "Asturias en pareja | Rutas, escapadas y planes para dos",
+  description:
+    "Descubrid Asturias en pareja con rutas, escapadas e ideas para organizar vuestro viaje a vuestro ritmo.",
+  isPartOf: { "@id": `${site}/#website` },
+  about: { "@id": `${site}/#organization` },
+  inLanguage: "es-ES",
+};
+
 export default function Home() {
   return (
-    <main className="home-page">
+    <main className="home-page">\n      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(homeStructuredData).replace(/</g, "\\\\u003c") }} />
       <header className="site-header home-header">
         <Link className="wordmark" href="/" aria-label="Asturias en pareja, inicio">
           <span className="wordmark-main">asturias<span className="wordmark-dot">.</span></span>
