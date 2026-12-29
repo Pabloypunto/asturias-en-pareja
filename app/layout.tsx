@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://asturiasenpareja.es"),
   title: {
     default: "Asturias en pareja | Viajes, escapadas y experiencias",
     template: "%s | Asturias en pareja",
