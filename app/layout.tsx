@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://asturias-en-pareja.netlify.app"),
   title: {
     default: "Asturias en pareja | Rutas, escapadas y planes para dos",
     template: "%s | Asturias en pareja",
