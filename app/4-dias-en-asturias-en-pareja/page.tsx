@@ -171,9 +171,10 @@ export default function FourDaysPage() {
         </Link>
         <nav className="main-nav" aria-label="Navegación principal">
           <Link href="/">Inicio</Link>
+          <a href="#resumen">Resumen</a>
           <a href="#itinerario">Itinerario</a>
+          <a href="#planes-extra">Planes para dos</a>
           <a href="#dormir">Dónde dormir</a>
-          <a href="#consejos">Consejos</a>
         </nav>
         <span className="header-note">GUÍA DE VIAJE · 4 DÍAS</span>
       </header>
@@ -210,12 +211,39 @@ export default function FourDaysPage() {
 
       <nav className="guide-index" aria-label="Contenido de la guía">
         <span>EN ESTA GUÍA</span>
-        <a href="#antes-de-salir">Antes de salir</a>
-        <a href="#itinerario">Los cuatro días</a>
-        <a href="#dormir">Dónde dormir</a>
-        <a href="#planes-extra">Planes diferentes</a>
-        <a href="#consejos">Consejos prácticos</a>
+        <a href="#resumen">La ruta en un vistazo</a>
+        <a href="#itinerario">Día a día</a>
+        <a href="#planes-extra">Planes para dos</a>
+        <a href="#dormir">Alojamientos</a>
+        <a href="#consejos">Consejos</a>
       </nav>
+
+      
+      <section className="guide-quickview" id="resumen" aria-labelledby="quickview-title">
+        <div className="quickview-heading">
+          <span className="guide-section-no">LA RUTA EN UN VISTAZO</span>
+          <h2 id="quickview-title">Cuatro días. Tres noches. Dos bases.</h2>
+          <p>Una primera lectura para saber si este recorrido encaja con vuestro viaje. Después podéis entrar directamente en el día que os interese.</p>
+        </div>
+        <div className="quickview-content">
+          <div className="quickview-days">
+            <a href="#dia-01"><span>01</span><div><strong>Oviedo</strong><small>Casco histórico y monte Naranco</small></div><b>↗</b></a>
+            <a href="#dia-02"><span>02</span><div><strong>Gijón y Lavandera</strong><small>Mar, cultura y experiencia sidrera</small></div><b>↗</b></a>
+            <a href="#dia-03"><span>03</span><div><strong>Ribadesella y costa oriental</strong><small>Tito Bustillo, Cuevona y playa de Vega</small></div><b>↗</b></a>
+            <a href="#dia-04"><span>04</span><div><strong>Cangas de Onís y Covadonga</strong><small>Lagos si el acceso y el tiempo acompañan</small></div><b>↗</b></a>
+          </div>
+          <aside className="quickview-aside">
+            <span className="quickview-aside-label">LO ESENCIAL</span>
+            <dl>
+              <div><dt>Cómo moverse</dt><dd>En coche</dd></div>
+              <div><dt>Dónde dormir</dt><dd>2 noches en Oviedo + 1 en el oriente</dd></div>
+              <div><dt>Para quién</dt><dd>Una primera escapada con ciudad, costa y montaña</dd></div>
+              <div><dt>Un consejo</dt><dd>Reservad con antelación las visitas con aforo limitado</dd></div>
+            </dl>
+            <a href="#consejos">Ver todos los consejos <span>↓</span></a>
+          </aside>
+        </div>
+      </section>
 
       <section className="guide-prelude" id="antes-de-salir">
         <div className="guide-prelude-heading">
@@ -223,7 +251,7 @@ export default function FourDaysPage() {
           <h2>La ruta está pensada para disfrutar, no para pasar el día en el coche.</h2>
         </div>
         <div className="guide-prelude-copy">
-          <p>La propuesta empieza en Oviedo y termina en el oriente asturiano. Las dos primeras noches se hacen en Oviedo; las dos últimas, en el entorno de Ribadesella o Llanes. Así se evita cambiar de alojamiento cada día y se reduce el recorrido de vuelta.</p>
+          <p>La propuesta empieza en Oviedo y avanza hacia el oriente. Las dos primeras noches se hacen en Oviedo y la tercera, en el entorno de Ribadesella o Llanes. El cuarto día se dedica a Covadonga y Cangas de Onís antes de emprender el regreso. Si preferís no cerrar el viaje con prisas, podéis añadir una cuarta noche en el oriente.</p>
           <p>Es una ruta para quienes viajan en coche y quieren combinar imprescindibles con algunas visitas menos habituales. No pretende cubrir toda Asturias: el occidente, los Oscos y buena parte de la montaña central merecen otro viaje.</p>
           <div className="guide-route-line">
             <span>OVIEDO</span><i /><span>GIJÓN</span><i /><span>RIBADESELLA</span><i /><span>COVADONGA</span>
@@ -238,7 +266,7 @@ export default function FourDaysPage() {
         </div>
 
         {days.map((day) => (
-          <article className="guide-day" key={day.number}>
+          <article className="guide-day" id={`dia-${day.number}`} key={day.number}>
             <div className="guide-day-aside">
               <span className="guide-day-number">{day.number}</span>
               <span className="guide-day-region">{day.region}</span>
@@ -306,14 +334,16 @@ export default function FourDaysPage() {
 
       <section className="guide-extras" id="planes-extra">
         <div className="guide-section-heading">
-          <div><span className="guide-section-no">03 / SI QUERÉIS SALIR DE LO HABITUAL</span><h2>Cuatro ideas para cambiar el guion.</h2></div>
-          <p>No hace falta añadirlas todas a la ruta. Elegid una según vuestros intereses, la época del año y el tiempo que tengáis.</p>
+          <div><span className="guide-section-no">03 / EXPERIENCIAS PARA COMPARTIR</span><h2>Planes diferentes para disfrutar Asturias en pareja.</h2></div>
+          <p>El itinerario marca el camino, pero no tiene por qué ser el único plan. Estas propuestas permiten darle otro carácter a la escapada: una visita especial, una pausa para dos o una noche que forme parte del recuerdo.</p>
         </div>
         <div className="guide-extra-list">
           <article><span>01 · HISTORIA Y PAISAJE</span><h3>La Campa Torres, en Gijón</h3><p>Un recinto fortificado marítimo con restos arqueológicos y vistas sobre la costa. Es una alternativa cultural al recorrido más habitual por el centro de Gijón y la entrada es gratuita.</p><a href="https://www.turismoasturias.es/descubre/cultura/museos-y-espacios-culturales/castros-y-espacios-arqueologicos/parque-arqueologico-natural-de-la-campa-torres" target="_blank" rel="noopener noreferrer">Consultar horarios oficiales ↗</a></article>
           <article><span>02 · CULTURA SIDRERA</span><h3>El túnel de la sidra de Casa Trabanco</h3><p>Una visita que une la elaboración de sidra, las pomaradas de Lavandera y un antiguo túnel ferroviario reutilizado como bodega. Requiere reserva y la visita ampliada incluye desniveles y escaleras.</p><a href="https://www.sidratrabanco.com/sidra-turismo" target="_blank" rel="noopener noreferrer">Ver visitas y horarios ↗</a></article>
           <article><span>03 · COSTA Y GEOLOGÍA</span><h3>Los Bufones de Pría</h3><p>El agua y el aire salen a presión por las chimeneas naturales cuando el mar golpea con fuerza. El espectáculo depende del estado de la mar: no es una atracción que pueda garantizarse cualquier día.</p><a href="https://www.turismoasturias.es/descubre/naturaleza/otros-espacios/bufones/bufones-de-pria" target="_blank" rel="noopener noreferrer">Cómo llegar y qué tener en cuenta ↗</a></article>
           <article><span>04 · ARTE PALEOLÍTICO</span><h3>La cueva de Tito Bustillo</h3><p>Una visita guiada de aforo muy limitado para conocer uno de los grandes conjuntos de arte rupestre paleolítico. La cueva abre solo durante una parte del año y exige reservar con antelación.</p><a href="https://www.centrotitobustillo.com/es/visita-la-cueva-de-tito-bustillo" target="_blank" rel="noopener noreferrer">Consultar temporada y entradas ↗</a></article>
+          <article><span>05 · UNA NOCHE DISTINTA</span><h3>Dormir en un glamping en el entorno de Ribadesella</h3><p>Burbujas del Sella plantea una forma diferente de pasar la noche: un alojamiento singular en Meluerda, pensado para disfrutar del entorno y del cielo. Puede ser el motivo para alargar la escapada una noche más.</p><a href="https://burbujasdelsella.com/" target="_blank" rel="noopener noreferrer">Conocer Burbujas del Sella ↗</a></article>
+          <article><span>06 · PAUSA Y BIENESTAR</span><h3>Reservar un rato de spa en Oviedo</h3><p>Si preferís bajar el ritmo después de las visitas, el Princesa Munia Hotel &amp; Spa permite combinar una ubicación céntrica con un momento de descanso. Comprobad qué circuitos y servicios están disponibles para visitantes que no se alojan allí.</p><a href="https://www.hotelprincesamunia.com/" target="_blank" rel="noopener noreferrer">Consultar servicios del hotel ↗</a></article>
         </div>
       </section>
 
