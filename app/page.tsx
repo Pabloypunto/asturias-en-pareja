@@ -42,7 +42,8 @@ const homeStructuredData = {
 
 export default function Home() {
   return (
-    <main className="home-page">\n      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(homeStructuredData).replace(/</g, "\\\\u003c") }} />
+    <main className="home-page">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(homeStructuredData).replace(/</g, String.fromCharCode(92) + "u003c") }} />
       <header className="site-header home-header">
         <Link className="wordmark" href="/" aria-label="Asturias en pareja, inicio">
           <span className="wordmark-main">asturias<span className="wordmark-dot">.</span></span>
