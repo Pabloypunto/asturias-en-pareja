@@ -8,6 +8,9 @@ export const metadata: Metadata = {
   },
   description:
     "Descubrid Asturias en pareja con rutas, escapadas e ideas para organizar vuestro viaje a vuestro ritmo. Itinerarios útiles para disfrutar juntos.",
+  verification: {
+    google: "gtSf8MbvQNK0NBQ97ulKbRAVbwistnjhMKp-ine77q4",
+  },
   openGraph: {
     type: "website",
     locale: "es_ES",
