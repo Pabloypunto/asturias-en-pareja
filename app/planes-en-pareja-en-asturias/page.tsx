@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 const siteUrl = "https://asturias-en-pareja.netlify.app";
-const pageUrl = \`\${siteUrl}/planes-en-pareja-en-asturias/\`;
+const pageUrl = `${siteUrl}/planes-en-pareja-en-asturias/`;
 
 export const metadata: Metadata = {
   title: "Planes en pareja en Asturias: experiencias para compartir",
@@ -21,13 +21,13 @@ export const metadata: Metadata = {
 const structuredData = {
   "@context": "https://schema.org",
   "@type": "Article",
-  "@id": \`\${pageUrl}#article\`,
+  "@id": `${pageUrl}#article`,
   headline: "Planes en pareja en Asturias: experiencias para compartir",
   description:
     "Ideas para disfrutar Asturias en pareja: cultura sidrera, rutas de naturaleza, gastronomía, bienestar y experiencias diferentes.",
   inLanguage: "es-ES",
   mainEntityOfPage: { "@type": "WebPage", "@id": pageUrl },
-  publisher: { "@type": "Organization", "@id": \`\${siteUrl}/#organization\`, name: "Asturias en pareja", url: siteUrl },
+  publisher: { "@type": "Organization", "@id": `${siteUrl}/#organization`, name: "Asturias en pareja", url: siteUrl },
 };
 
 const plans = [
