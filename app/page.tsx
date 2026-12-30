@@ -24,8 +24,8 @@ const routeNotes = [
     title: "Planes para compartir",
     area: "EXPERIENCIAS Y LUGARES",
     detail: "Pequeños descubrimientos, mesas que merecen el viaje y actividades que se salen un poco de lo previsto.",
-    href: "#proximamente",
-    action: "Próximamente",
+    href: "/planes-en-pareja-en-asturias/",
+    action: "Explorar planes",
   },
 ];
 
@@ -104,6 +104,7 @@ export default function Home() {
         <div className="manifesto-copy">
           <h2>No queremos enseñaros toda Asturias. Queremos ayudaros a elegir <span>bien qué vivir.</span></h2>
           <p>Un buen viaje no se mide por el número de lugares visitados. Se recuerda por una comida que alargasteis, una carretera que no esperabais, una playa en la que os quedasteis más de la cuenta o un alojamiento al que apetece volver.</p>
+          <Link className="manifesto-more" href="/nuestra-mirada/">Conoced nuestra forma de elegir <span>↗</span></Link>
         </div>
         <div className="manifesto-signature">MENOS CHECKLIST.<br />MÁS VIAJE.</div>
       </section>
