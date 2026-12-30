@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import SeasonalGuide from "../components/SeasonalGuide";
 
 const siteUrl = "https://asturias-en-pareja.netlify.app";
 const articleStructuredData = {
@@ -142,7 +143,8 @@ export default function WeekendPage() {
           <Link href="/">Inicio</Link>
           <a href="#resumen">Resumen</a>
           <a href="#itinerario">Itinerario</a>
-          <a href="#dormir">Dónde dormir</a>
+          <a href="#estaciones">Según la estación</a>
+        <a href="#dormir">Dónde dormir</a>
         </nav>
         <span className="header-note">GUÍA DE VIAJE · 48 HORAS</span>
       </header>
@@ -260,6 +262,77 @@ export default function WeekendPage() {
           </article>
         ))}
       </section>
+
+      <SeasonalGuide
+        eyebrow="02 / UNA ESCAPADA PARA CADA ESTACIÓN"
+        title="Dos días. Cuatro versiones de la misma escapada."
+        intro="Villaviciosa, Tazones, Rodiles y Lastres siguen estando ahí, pero la experiencia cambia mucho según el mes. Estas son las pequeñas decisiones que pueden transformar el fin de semana sin obligaros a rehacer la ruta."
+        seasons={[
+          {
+            name: "Primavera",
+            period: "MARZO · ABRIL · MAYO",
+            note: "Pomaradas en flor y paseos junto a la ría",
+            title: "Buscad la Asturias que florece.",
+            description: "La floración de los manzanos añade un motivo especial para recorrer el entorno rural de Villaviciosa. La ría también merece una parada pausada: es un espacio natural de gran interés durante todo el año.",
+            ideas: [
+              "Si os apetece una experiencia ligada a la sidra, preguntad por visitas a pomaradas o actividades de temporada en los llagares.",
+              "En la ría, elegid un paseo tranquilo y observad el paisaje desde los puntos habilitados, sin salir de los itinerarios señalizados."
+            ],
+            adjustment: "Mantened Tazones y Lastres, pero reservad un rato adicional para el entorno rural de Villaviciosa. La floración depende de la meteorología y no se puede garantizar en una fecha concreta.",
+            links: [
+              { label: "La sidra y la floración del manzano", url: "https://www.turismoasturias.es/gastronomia/sidra" },
+              { label: "Reserva Natural de la Ría de Villaviciosa", url: "https://www.turismoasturias.es/descubre/naturaleza/espacios-protegidos/ria-de-villaviciosa" }
+            ]
+          },
+          {
+            name: "Verano",
+            period: "JUNIO · JULIO · AGOSTO",
+            note: "Rodiles, mar y pueblos con más ambiente",
+            title: "La playa puede ser el plan, no una parada más.",
+            description: "Con más horas de luz, Rodiles gana protagonismo y Tazones y Lastres invitan a alargar el paseo y la comida. También es cuando más se nota la afluencia, especialmente en los accesos y aparcamientos de la costa.",
+            ideas: [
+              "Elegid entre dedicar más tiempo a Rodiles o explorar la ría: intentar hacer ambas cosas con calma puede alargar demasiado la jornada.",
+              "Visitad Tazones y Lastres temprano o al final de la tarde, y reservad la comida si tenéis un restaurante concreto en mente."
+            ],
+            adjustment: "Empezad temprano, dejad Rodiles para la mañana o la tarde y evitad encadenar demasiadas paradas en las horas centrales. Comprobad el estado del mar y las condiciones de baño.",
+            links: [
+              { label: "Información turística de la ría y Rodiles", url: "https://www.turismoasturias.es/descubre/naturaleza/espacios-protegidos/ria-de-villaviciosa" }
+            ]
+          },
+          {
+            name: "Otoño",
+            period: "SEPTIEMBRE · OCTUBRE · NOVIEMBRE",
+            note: "Recogida de manzana y aves migratorias",
+            title: "La ría y la manzana cuentan otra historia.",
+            description: "En otoño, la recogida de manzana conecta el paisaje de Villaviciosa con la cultura sidrera. Además, la ría recibe aves en paso migratorio y se convierte en un lugar especialmente interesante para observar la fauna.",
+            ideas: [
+              "Preguntad por experiencias de recogida o mayanza de manzana: dependen de la campaña y de la programación de cada llagar.",
+              "Acercaos a los puntos de observación de la ría con prismáticos si tenéis, respetando siempre las zonas protegidas y la tranquilidad de las aves."
+            ],
+            adjustment: "Dedicad más tiempo a Villaviciosa y su ría el primer día. Si el cielo está cubierto, no descartéis la observación de aves: lo importante es escoger un punto seguro y adecuado.",
+            links: [
+              { label: "La sidra y la recogida de manzana", url: "https://www.turismoasturias.es/gastronomia/sidra" },
+              { label: "Aves en la Ría de Villaviciosa", url: "https://www.turismoasturias.es/descubre/naturaleza/observacion-de-flora-y-fauna/viendo-aves-en-asturias" }
+            ]
+          },
+          {
+            name: "Invierno",
+            period: "DICIEMBRE · ENERO · FEBRERO",
+            note: "Ría, gastronomía y un plan a cubierto",
+            title: "Cambiad la playa por una escapada más pausada.",
+            description: "La costa sigue teniendo atractivo, pero los días cortos y el estado del mar aconsejan no convertir los paseos expuestos en una obligación. La ría es especialmente interesante para la invernada de aves acuáticas.",
+            ideas: [
+              "Reservad tiempo para observar la ría desde los lugares habilitados y completad el día con una comida larga en Villaviciosa o Lastres.",
+              "El MUJA, en Colunga, puede ser el plan cultural a cubierto: cierra durante enero y tiene calendario reducido en febrero, noviembre y diciembre."
+            ],
+            adjustment: "Mantened Tazones y Lastres si el tiempo permite pasear con seguridad, pero dejad Rodiles como una parada opcional. Si viajáis en enero, no contéis con el MUJA como alternativa: permanece cerrado todo el mes.",
+            links: [
+              { label: "Aves invernantes en la ría", url: "https://www.turismoasturias.es/descubre/naturaleza/observacion-de-flora-y-fauna/viendo-aves-en-asturias" },
+              { label: "Horarios oficiales del MUJA", url: "https://www.museojurasicoasturias.com/es/horarios" }
+            ]
+          }
+        ]}
+      />
 
       <section className="guide-stays" id="dormir">
         <div className="guide-section-heading">
