@@ -841,7 +841,7 @@ a { color: inherit; text-decoration: none; }
 .weekend-page .guide-prelude { border-bottom:1px solid var(--guide-line); }
 .weekend-page .guide-day-region { max-width:145px; }
 .weekend-page .guide-day-sleep { max-width:150px; }
-.weekend-page .weekend-related {
+.guide-page .weekend-related {
   width:min(1160px,calc(100% - 104px));
   margin:0 auto 78px;
   padding:35px 40px 38px;
@@ -849,7 +849,7 @@ a { color: inherit; text-decoration: none; }
   border-bottom:1px solid var(--guide-line);
   background:#e8ebe3;
 }
-.weekend-page .weekend-related h2 {
+.guide-page .weekend-related h2 {
   max-width:650px;
   margin:12px 0 10px;
   color:var(--guide-green);
@@ -857,14 +857,14 @@ a { color: inherit; text-decoration: none; }
   font-weight:600;
   letter-spacing:-1.4px;
 }
-.weekend-page .weekend-related p {
+.guide-page .weekend-related p {
   max-width:700px;
   margin:0 0 18px;
   color:#66675f;
   font-size:12px;
   line-height:1.85;
 }
-.weekend-page .weekend-related > a {
+.guide-page .weekend-related > a {
   display:inline-flex;
   gap:24px;
   align-items:center;
@@ -874,12 +874,12 @@ a { color: inherit; text-decoration: none; }
   font-size:10px;
   font-weight:700;
 }
-.weekend-page .weekend-related > a span { color:var(--guide-rust); font-size:14px; }
+.guide-page .weekend-related > a span { color:var(--guide-rust); font-size:14px; }
 @media(max-width:900px) {
-  .weekend-page .weekend-related { width:calc(100% - 56px); }
+  .guide-page .weekend-related { width:calc(100% - 56px); }
 }
 @media(max-width:600px) {
-  .weekend-page .weekend-related { width:calc(100% - 36px); margin-bottom:55px; padding:25px 20px 27px; }
-  .weekend-page .weekend-related h2 { font-size:29px; }
-  .weekend-page .weekend-related p { font-size:11px; }
+  .guide-page .weekend-related { width:calc(100% - 36px); margin-bottom:55px; padding:25px 20px 27px; }
+  .guide-page .weekend-related h2 { font-size:29px; }
+  .guide-page .weekend-related p { font-size:11px; }
 }
