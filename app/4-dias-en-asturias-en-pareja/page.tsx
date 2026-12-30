@@ -51,10 +51,11 @@ const days = [
       "Reservad un rato para el monte Naranco y el conjunto prerrománico. Santa María del Naranco y San Miguel de Lillo ofrecen una visita cultural muy distinta a la del centro urbano. Comprobad los horarios de acceso antes de subir.",
       "Si preferís no hacer otra visita monumental, quedaos en la ciudad y alargad el paseo por el Campo de San Francisco y las calles comerciales del centro.",
     ],
-    meal: "Para una comida o cena especial, Ca’ Suso trabaja la cocina asturiana desde una perspectiva contemporánea y con atención al producto. Si os apetece una comida más tradicional en pleno casco antiguo, El Fondín de Trascorrales es una alternativa. Son dos estilos distintos: elegid según el tipo de primera noche que os apetezca.",
+    meal: "Para una comida o cena especial, Ca’ Suso trabaja la cocina asturiana desde una perspectiva contemporánea y con atención al producto. Si os apetece una comida más tradicional en pleno casco antiguo, El Fondín de Trascorrales es una alternativa. Y para una parada más informal durante el paseo, El Casto, en la plaza de Alfonso II, tiene una terraza con vistas directas a la Catedral: lo recomendaría sobre todo para tomar algo y disfrutar del ambiente, no como sustituto de una comida gastronómica. Son planes distintos; elegid según el momento del día.",
     mealLinks: [
       { label: "Ca’ Suso", url: "https://ca-suso.com/" },
       { label: "El Fondín de Trascorrales", url: "https://www.google.com/maps/search/?api=1&query=El+Fondin+de+Trascorrales+Oviedo" },
+      { label: "El Casto · ubicación", url: "https://www.google.com/maps/search/?api=1&query=El+Casto+Oviedo" },
     ],
     together:
       "Una buena forma de cerrar el día es subir al Naranco al final de la tarde si el tiempo acompaña. No es una actividad organizada ni hace falta reservar: es simplemente cambiar el último paseo urbano por una panorámica de Oviedo y su entorno.",
@@ -76,10 +77,11 @@ const days = [
       "Salid hacia Lavandera, a unos diez kilómetros de Gijón, para conocer Casa Trabanco. La visita Orígenes explica la elaboración tradicional de la sidra e incluye degustación y un pequeño curso de escanciado.",
       "Si queréis dedicarle más tiempo, la experiencia Orígenes y Túnel de la Sidra añade un paseo por el entorno, las pomaradas y la visita a un antiguo túnel ferroviario utilizado como bodega. Dura aproximadamente dos horas y requiere reserva previa.",
     ],
-    meal: "Casa Trabanco también tiene restaurante en el propio llagar, con cocina asturiana y producto de su huerta. Es una opción coherente si reserváis la visita y queréis concentrar la experiencia en el mismo lugar. Para una cena de cocina japonesa con producto del Cantábrico en Gijón, Fumu propone un menú omakase; sus turnos publicados son a las 15:00 y a las 22:15, por lo que conviene organizar el día alrededor de la reserva.",
+    meal: "Casa Trabanco también tiene restaurante en el propio llagar, con cocina asturiana y producto de su huerta. Es una opción coherente si reserváis la visita y queréis concentrar la experiencia en el mismo lugar. Si preferís volver a Gijón y comer algo más informal, Andarica es una de las aperturas gastronómicas que más atención ha recibido en 2026: una barra de marisco y cocina de producto donde compartir nécoras, berberechos, conservas, platos de brasa y vinos. Para una cena de cocina japonesa con producto del Cantábrico, Fumu propone un menú omakase; sus turnos publicados son a las 15:00 y a las 22:15, por lo que conviene organizar el día alrededor de la reserva.",
     mealLinks: [
       { label: "Casa Trabanco: restaurante y visitas", url: "https://www.casatrabanco.com/" },
       { label: "Fumu: carta y reservas", url: "https://www.fumuomakase.es/" },
+      { label: "Andarica · información y ubicación", url: "https://www.google.com/maps/search/?api=1&query=Andarica+Gijon" },
     ],
     together:
       "La visita al túnel de la sidra es la experiencia diferente de esta jornada: no es solo una degustación, sino una forma de conocer el paisaje de manzanos y una parte de la historia industrial y sidrera del concejo.",
@@ -101,11 +103,12 @@ const days = [
       "Terminad la parte de costa en la playa de Vega y el desfiladero de Entrepeñes. El conjunto está protegido por sus valores geológicos y naturales; utilizad los accesos habilitados y evitad pisar la vegetación de las dunas.",
       "Si el mar está movido y las condiciones son seguras, podéis sustituir parte de la tarde por una visita a los Bufones de Pría. El fenómeno se aprecia mejor con fuerte marejada, pero nunca hay que acercarse al borde de los acantilados ni situarse sobre las grietas.",
     ],
-    meal: "Para convertir la parada en la playa de Vega en una comida especial, Güeyu Mar trabaja pescados y mariscos del Cantábrico y está junto al arenal. Abre para comidas y recomienda reservar por teléfono. Si preferís quedaros en Ribadesella, Quince Nudos es otra opción de cocina marinera y arroces; La Huertona ofrece una propuesta de mercado y brasa.",
+    meal: "Para convertir la parada en la playa de Vega en una comida especial, Güeyu Mar trabaja pescados y mariscos del Cantábrico y está junto al arenal. Recomienda reservar por teléfono. Si preferís quedaros en Ribadesella, Quince Nudos es una opción de cocina marinera y arroces; La Huertona ofrece una propuesta de mercado y brasa cerca de Tito Bustillo. Para una comida diferente, a unos cinco minutos del centro de Ribadesella, Las Terrazas de Sardalla combina cocina de mercado, producto de mar y montaña y espacios ajardinados. Cuenta con Solete Guía Repsol y recomendación de Traveler; comprobad su calendario de apertura y reservad antes de desplazaros.",
     mealLinks: [
       { label: "Güeyu Mar: información y reservas", url: "https://gueyumar.es/reservas/" },
       { label: "Quince Nudos", url: "https://www.google.com/maps/search/?api=1&query=Quince+Nudos+Ribadesella" },
       { label: "La Huertona", url: "https://www.google.com/maps/search/?api=1&query=La+Huertona+Ribadesella" },
+      { label: "Las Terrazas de Sardalla · web y reservas", url: "https://lasterrazasdesardalla.com/" },
     ],
     together:
       "La Cuevona es una de esas paradas que se recuerdan precisamente porque no se parece a una visita monumental convencional. Combinadla con un paseo por Vega y tendréis una jornada variada sin encadenar demasiados kilómetros.",
@@ -127,10 +130,11 @@ const days = [
       "A la vuelta, reservad tiempo para el Santuario de Covadonga y para pasear por Cangas de Onís. No intentéis añadir otra gran excursión: después de varios días de carretera, es mejor dejar espacio para comer con calma y emprender el regreso.",
       "Si no podéis o no queréis subir a los Lagos, convertid la jornada en un recorrido más pausado por Covadonga y Cangas. Otra alternativa es dedicar el día a Llanes y los Bufones de Pría, especialmente si preferís seguir explorando la costa.",
     ],
-    meal: "En Cangas de Onís podéis optar por una comida tradicional en La Sifonería, conocida por su cocina asturiana y sus raciones para compartir. Si os apetece comer junto al entorno del Puente Romano, La Peskatería combina mariscos, pescados y arroces. Reservad y consultad la carta actual antes de desplazaros.",
+    meal: "En Cangas de Onís, La Sifonería es una opción informal para sidra, vermú y raciones asturianas. Para una comida más pausada, El Molín de la Pedrera trabaja cocina regional con producto de la zona y algunos platos actualizados; entre sus especialidades figuran el crujiente de Cabrales con avellanas y el rabo de toro con parmentier de Gamonéu. Si os apetece comer junto al entorno del Puente Romano, La Peskatería combina mariscos, pescados y arroces. Son tres estilos distintos; consultad la carta y reservad especialmente si queréis comer en El Molín.",
     mealLinks: [
       { label: "La Sifonería", url: "https://www.google.com/maps/search/?api=1&query=La+Sifoneria+Cangas+de+Onis" },
       { label: "La Peskatería", url: "https://www.google.com/maps/search/?api=1&query=La+Peskateria+Cangas+de+Onis" },
+      { label: "El Molín de la Pedrera · web y reservas", url: "https://elmolindelapedrera.com/" },
     ],
     together:
       "El plan en pareja aquí no consiste en añadir actividades por añadirlas: consiste en escoger una sola gran visita de montaña y disfrutarla sin prisas. Si el día está despejado, los Lagos; si no, una jornada corta entre Covadonga y Cangas será una mejor decisión.",
