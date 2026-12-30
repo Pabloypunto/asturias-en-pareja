@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import SeasonalGuide from "../components/SeasonalGuide";
 
 const siteUrl = "https://asturias-en-pareja.netlify.app";
 const articleStructuredData = {
@@ -207,6 +208,8 @@ export default function FourDaysPage() {
           <a href="#resumen">Resumen</a>
           <a href="#itinerario">Itinerario</a>
           <a href="#planes-extra">Planes para dos</a>
+        <a href="#estaciones">Según la estación</a>
+          <a href="#estaciones">Según la estación</a>
           <a href="#dormir">Dónde dormir</a>
         </nav>
         <span className="header-note">GUÍA DE VIAJE · 4 DÍAS</span>
@@ -339,6 +342,76 @@ export default function FourDaysPage() {
           </article>
         ))}
       </section>
+
+      <SeasonalGuide
+        eyebrow="02 / ASTURIAS SEGÚN LA ESTACIÓN"
+        title="La misma ruta, cuatro maneras de vivirla."
+        intro="El recorrido puede mantenerse, pero no hace falta vivirlo igual. Elegid la época del año y ajustad una o dos experiencias: la floración de las pomaradas, la costa en verano, la cultura sidrera en otoño o un plan más recogido cuando llega el invierno."
+        seasons={[
+          {
+            name: "Primavera",
+            period: "MARZO · ABRIL · MAYO",
+            note: "Pomaradas en flor y primeras visitas de temporada",
+            title: "Seguid el rastro de la floración.",
+            description: "La primavera transforma el paisaje de los manzanos. Es un buen momento para fijarse en las pomaradas del entorno rural y combinar ese paseo con una experiencia sidrera. En el oriente, la cueva de Tito Bustillo suele iniciar su temporada de visitas en marzo, aunque las fechas y los cupos se publican cada año.",
+            ideas: [
+              "En Lavandera, reservad Casa Trabanco si queréis conocer el proceso de elaboración de la sidra y su entorno de pomaradas.",
+              "Si vais a Ribadesella, comprobad el calendario de Tito Bustillo y reservad la visita guiada antes de organizar el día."
+            ],
+            adjustment: "Mantened el itinerario, pero dad prioridad a la visita de Tito Bustillo si está abierta. La floración depende de la evolución de la primavera y no tiene una fecha fija.",
+            links: [
+              { label: "La sidra y su ciclo estacional", url: "https://www.turismoasturias.es/gastronomia/sidra" },
+              { label: "Temporada y entradas de Tito Bustillo", url: "https://www.centrotitobustillo.com/es/horarios-y-tarifas-cueva-de-tito-bustillo" }
+            ]
+          },
+          {
+            name: "Verano",
+            period: "JUNIO · JULIO · AGOSTO",
+            note: "Más horas de luz, playas y accesos regulados",
+            title: "Aprovechad el día, no intentéis abarcar más.",
+            description: "Es la época más sencilla para combinar costa y montaña, pero también la de mayor afluencia. Rodiles, Vega y los paseos junto al mar ganan protagonismo; los Lagos de Covadonga, por su parte, pueden estar sujetos a planes especiales de acceso.",
+            ideas: [
+              "En Gijón y Ribadesella, reservad tiempo para el paseo marítimo o la playa, preferiblemente a primera hora o al final de la tarde.",
+              "Si subís a los Lagos, consultad el plan de transporte y acceso vigente antes de salir; no deis por hecho que podréis llegar en coche."
+            ],
+            adjustment: "Adelantad la visita a Covadonga y los Lagos, y dejad las playas para las horas más amables. Reservad con antelación restaurantes y actividades con plazas limitadas.",
+            links: [
+              { label: "Acceso oficial a los Lagos de Covadonga", url: "https://www.turismoasturias.es/organiza-tu-viaje/como-llegar/acceso-a-lagos" }
+            ]
+          },
+          {
+            name: "Otoño",
+            period: "SEPTIEMBRE · OCTUBRE · NOVIEMBRE",
+            note: "La temporada de la manzana y la sidra",
+            title: "Haced que la sidra sea parte del viaje.",
+            description: "Octubre y noviembre están ligados a la maduración y recogida de la manzana. La experiencia sidrera adquiere otro sentido en esta época: no es solo probar una bebida, sino acercarse al paisaje y al trabajo que hay detrás de ella.",
+            ideas: [
+              "Reservad una visita en Casa Trabanco y preguntad qué actividades vinculadas a la temporada están disponibles en vuestras fechas.",
+              "En el oriente, los días más tranquilos permiten disfrutar de Ribadesella, la playa de Vega o los pueblos sin tanta presión de visitantes."
+            ],
+            adjustment: "Conservad la jornada de Gijón y Lavandera, pero convertid la visita al llagar en una de las reservas centrales del viaje. La recogida y las actividades concretas dependen de la campaña anual.",
+            links: [
+              { label: "El ciclo de la manzana y la sidra", url: "https://www.turismoasturias.es/gastronomia/sidra" },
+              { label: "Visitas de Casa Trabanco", url: "https://www.sidratrabanco.com/sidra-turismo" }
+            ]
+          },
+          {
+            name: "Invierno",
+            period: "DICIEMBRE · ENERO · FEBRERO",
+            note: "Menos costa, más sobremesa y planes flexibles",
+            title: "No forcéis la montaña si el tiempo no acompaña.",
+            description: "Los días son más cortos y la meteorología puede condicionar los desplazamientos. El viaje funciona mejor si alternáis paseos urbanos, gastronomía y una experiencia reservada, dejando la costa expuesta y la subida a los Lagos para una ventana segura.",
+            ideas: [
+              "Aprovechad Oviedo y Gijón para recorrer sus cascos históricos sin depender de una jornada completa al aire libre.",
+              "Consultad la apertura de Casa Trabanco y de los restaurantes con antelación: los horarios y las visitas pueden cambiar en temporada baja."
+            ],
+            adjustment: "Mantened los dos primeros días, pero tratad el cuarto como una jornada flexible. Si hay nieve, hielo, niebla o viento fuerte, sustituid la subida a los Lagos por Covadonga y Cangas de Onís, sin añadir desplazamientos innecesarios.",
+            links: [
+              { label: "Información de visitas de Casa Trabanco", url: "https://www.sidratrabanco.com/sidra-turismo" }
+            ]
+          }
+        ]}
+      />
 
       <section className="guide-stays" id="dormir">
         <div className="guide-section-heading">
