@@ -386,6 +386,16 @@ export default function WeekendPage() {
         </div>
       </section>
 
+
+      <section className="guide-decision">
+        <div><span className="guide-section-no">UNA DECISIÓN ANTES DE RESERVAR</span><h2>En 48 horas, una buena reserva vale más que tres paradas extra.</h2></div>
+        <div className="guide-decision-steps">
+          <article><span>01</span><div><h3>Elegid dónde queréis comer.</h3><p>Si El Portal de Tazones o Native Bonjour son parte importante de la escapada, consultad primero sus horarios y disponibilidad y organizad el recorrido alrededor de la reserva.</p></div></article>
+          <article><span>02</span><div><h3>Comprobad qué abre ese día.</h3><p>El MUJA y las visitas a llagares tienen calendarios propios. No deis por hecho que estarán disponibles cualquier día del fin de semana o en cualquier época del año.</p></div></article>
+          <article><span>03</span><div><h3>Dejad una parada como opción, no como obligación.</h3><p>La ría, Rodiles y los pueblos costeros se disfrutan más cuando podéis ajustar el plan a la marea, el viento y el tiempo que os apetezca pasar en cada sitio.</p></div></article>
+        </div>
+      </section>
+
       <section className="guide-faq">
         <span className="guide-section-no">05 / DUDAS FRECUENTES</span>
         <h2>Antes de organizar un fin de semana en Asturias en pareja</h2>
@@ -397,6 +407,15 @@ export default function WeekendPage() {
         <h2>¿Tenéis algún día más?</h2>
         <p>Si podéis alargar la escapada, nuestra ruta de cuatro días continúa hacia Oviedo, Gijón, Ribadesella y los Picos de Europa. Es una propuesta distinta, no una ampliación obligatoria de este fin de semana.</p>
         <Link href="/4-dias-en-asturias-en-pareja/">Descubrir Asturias en pareja en 4 días <span>↗</span></Link>
+      </section>
+
+      <section className="guide-next-reading">
+        <span className="guide-section-no">SEGUIR DESCUBRIENDO</span>
+        <div><h2>El recorrido es solo una parte del viaje.</h2><p>Si queréis elegir una experiencia concreta o conocer el criterio detrás de nuestras recomendaciones, podéis continuar por estas dos páginas.</p></div>
+        <div className="guide-next-links">
+          <Link href="/planes-en-pareja-en-asturias/">Planes en pareja en Asturias <span>↗</span></Link>
+          <Link href="/nuestra-mirada/">Nuestra mirada y criterios editoriales <span>↗</span></Link>
+        </div>
       </section>
 
       <section className="guide-end">
