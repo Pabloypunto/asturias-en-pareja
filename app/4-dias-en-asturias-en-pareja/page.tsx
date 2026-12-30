@@ -493,12 +493,19 @@ export default function FourDaysPage() {
       </section>
 
       <footer className="site-footer">
-        <Link className="wordmark footer-wordmark" href="/">
-          <span className="wordmark-main">asturias<span className="wordmark-dot">.</span></span>
-          <span className="wordmark-sub">en pareja</span>
-        </Link>
-        <p>Una guía para descubrir Asturias juntos.</p>
-        <div className="footer-links"><Link href="/">Inicio</Link><a href="#itinerario">Volver al itinerario ↑</a></div>
+        <div className="footer-brand">
+          <Link className="wordmark footer-wordmark" href="/" aria-label="Asturias en pareja, inicio">
+            <span className="wordmark-main">asturias<span className="wordmark-dot">.</span></span>
+            <span className="wordmark-sub">en pareja</span>
+          </Link>
+          <p>Una guía para descubrir Asturias juntos.</p>
+        </div>
+        <nav className="footer-links" aria-label="Navegación del pie de página">
+          <Link href="/">Inicio</Link>
+          <Link href="/4-dias-en-asturias-en-pareja/">Ruta de cuatro días</Link>
+          <Link href="/fin-de-semana-en-asturias-en-pareja/">Escapada de fin de semana</Link>
+          <Link href="/politica-de-cookies/">Política de cookies</Link>
+        </nav>
         <span className="footer-small">© {new Date().getFullYear()} Asturias en pareja</span>
       </footer>
     </main>
