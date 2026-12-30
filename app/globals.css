@@ -883,3 +883,186 @@ a { color: inherit; text-decoration: none; }
   .guide-page .weekend-related h2 { font-size:29px; }
   .guide-page .weekend-related p { font-size:11px; }
 }
+
+
+/* =========================================================
+   GUÍAS · SELECTOR EDITORIAL DE ESTACIONES
+========================================================= */
+.seasonal-guide {
+  width:min(1160px,calc(100% - 104px));
+  margin:0 auto;
+  padding:78px 0 82px;
+  border-top:1px solid var(--guide-line);
+  border-bottom:1px solid var(--guide-line);
+}
+.seasonal-heading {
+  display:grid;
+  grid-template-columns:1fr .72fr;
+  gap:8%;
+  align-items:end;
+  margin-bottom:34px;
+}
+.seasonal-heading h2 {
+  max-width:650px;
+  margin:12px 0 0;
+  color:var(--guide-ink);
+  font-size:clamp(36px,4.2vw,51px);
+  font-weight:500;
+  line-height:1.04;
+  letter-spacing:-2px;
+}
+.seasonal-heading > p {
+  max-width:440px;
+  margin:0 0 4px;
+  color:var(--guide-muted);
+  font-size:11px;
+  line-height:1.9;
+}
+.seasonal-grid {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:12px;
+}
+.seasonal-card {
+  align-self:start;
+  border:1px solid var(--guide-line);
+  background:rgba(255,255,255,.2);
+  transition:background .25s ease,border-color .25s ease;
+}
+.seasonal-card[open] {
+  background:#eeece4;
+  border-color:rgba(51,77,66,.42);
+}
+.seasonal-card summary {
+  display:grid;
+  grid-template-columns:36px minmax(0,1fr) 28px;
+  gap:14px;
+  align-items:center;
+  min-height:112px;
+  padding:18px 21px;
+  cursor:pointer;
+  list-style:none;
+}
+.seasonal-card summary::-webkit-details-marker { display:none; }
+.seasonal-number {
+  align-self:start;
+  padding-top:4px;
+  color:var(--guide-rust);
+  font-size:10px;
+  font-weight:700;
+  letter-spacing:1px;
+}
+.seasonal-summary-copy { display:grid; gap:4px; }
+.seasonal-period {
+  color:var(--guide-rust);
+  font-size:7px;
+  font-weight:700;
+  letter-spacing:1.5px;
+}
+.seasonal-summary-copy strong {
+  color:var(--guide-ink);
+  font-size:23px;
+  font-weight:600;
+  letter-spacing:-.7px;
+}
+.seasonal-note {
+  color:var(--guide-muted);
+  font-size:9px;
+  line-height:1.5;
+}
+.seasonal-toggle {
+  display:grid;
+  width:27px;
+  height:27px;
+  place-items:center;
+  border:1px solid var(--guide-line);
+  border-radius:50%;
+  color:var(--guide-green);
+  font-size:18px;
+  font-weight:300;
+  transition:transform .25s ease,background .25s ease,color .25s ease;
+}
+.seasonal-card[open] .seasonal-toggle {
+  transform:rotate(45deg);
+  background:var(--guide-green);
+  color:#fff;
+}
+.seasonal-content {
+  padding:0 25px 24px 71px;
+  animation:seasonal-reveal .25s ease both;
+}
+.seasonal-content h3 {
+  margin:0 0 9px;
+  color:var(--guide-green);
+  font-size:20px;
+  font-weight:600;
+  letter-spacing:-.6px;
+}
+.seasonal-content > p,.seasonal-content li,.seasonal-adjustment p {
+  color:#66675f;
+  font-size:10px;
+  line-height:1.85;
+}
+.seasonal-content > p { margin:0 0 13px; }
+.seasonal-content ul {
+  display:grid;
+  gap:7px;
+  margin:0 0 16px;
+  padding-left:17px;
+}
+.seasonal-content li::marker { color:var(--guide-rust); }
+.seasonal-adjustment {
+  padding:14px 15px;
+  border-left:2px solid var(--guide-rust);
+  background:#e4e8df;
+}
+.seasonal-adjustment strong {
+  color:var(--guide-green);
+  font-size:9px;
+}
+.seasonal-adjustment p { margin:5px 0 0; }
+.seasonal-links {
+  display:flex;
+  flex-wrap:wrap;
+  gap:9px 18px;
+  margin-top:14px;
+}
+.seasonal-links a {
+  color:var(--guide-green);
+  font-size:9px;
+  font-weight:700;
+  text-underline-offset:3px;
+}
+.seasonal-footnote {
+  margin:18px 0 0;
+  color:#85847a;
+  font-size:8px;
+  line-height:1.7;
+}
+@keyframes seasonal-reveal {
+  from { opacity:0; transform:translateY(-5px); }
+  to { opacity:1; transform:translateY(0); }
+}
+.seasonal-card summary:focus-visible {
+  outline:2px solid var(--guide-rust);
+  outline-offset:-4px;
+}
+@media(max-width:900px) {
+  .seasonal-guide { width:calc(100% - 56px); }
+  .seasonal-heading { grid-template-columns:1fr; gap:15px; }
+  .seasonal-heading > p { max-width:680px; }
+}
+@media(max-width:600px) {
+  .seasonal-guide { width:calc(100% - 36px); padding:57px 0 61px; }
+  .seasonal-heading { margin-bottom:25px; }
+  .seasonal-heading h2 { font-size:35px; }
+  .seasonal-grid { grid-template-columns:1fr; gap:9px; }
+  .seasonal-card summary { min-height:91px; grid-template-columns:25px minmax(0,1fr) 26px; gap:10px; padding:15px 14px; }
+  .seasonal-summary-copy strong { font-size:21px; }
+  .seasonal-content { padding:0 16px 19px 49px; }
+  .seasonal-content h3 { font-size:18px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .seasonal-card,.seasonal-toggle { transition:none; }
+  .seasonal-content { animation:none; }
+}
