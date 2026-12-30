@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 const siteUrl = "https://asturias-en-pareja.netlify.app";
-const pageUrl = \`\${siteUrl}/nuestra-mirada/\`;
+const pageUrl = `${siteUrl}/nuestra-mirada/`;
 
 export const metadata: Metadata = {
   title: "Nuestra mirada: cómo recomendamos Asturias en pareja",
@@ -21,13 +21,13 @@ export const metadata: Metadata = {
 const structuredData = {
   "@context": "https://schema.org",
   "@type": "AboutPage",
-  "@id": \`\${pageUrl}#about\`,
+  "@id": `${pageUrl}#about`,
   url: pageUrl,
   name: "Nuestra mirada | Asturias en pareja",
   description: "Criterios editoriales y principios de selección de Asturias en pareja.",
   inLanguage: "es-ES",
-  isPartOf: { "@id": \`\${siteUrl}/#website\` },
-  about: { "@id": \`\${siteUrl}/#organization\` },
+  isPartOf: { "@id": `${siteUrl}/#website` },
+  about: { "@id": `${siteUrl}/#organization` },
 };
 
 export default function AboutPage() {
