@@ -208,7 +208,6 @@ export default function FourDaysPage() {
           <a href="#resumen">Resumen</a>
           <a href="#itinerario">Itinerario</a>
           <a href="#planes-extra">Planes para dos</a>
-        <a href="#estaciones">Según la estación</a>
           <a href="#estaciones">Según la estación</a>
           <a href="#dormir">Dónde dormir</a>
         </nav>
@@ -250,6 +249,7 @@ export default function FourDaysPage() {
         <a href="#resumen">La ruta en un vistazo</a>
         <a href="#itinerario">Día a día</a>
         <a href="#planes-extra">Planes para dos</a>
+        <a href="#estaciones">Según la estación</a>
         <a href="#dormir">Alojamientos</a>
         <a href="#consejos">Consejos</a>
       </nav>
