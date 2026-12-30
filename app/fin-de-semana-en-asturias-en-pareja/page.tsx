@@ -436,6 +436,8 @@ export default function WeekendPage() {
           <Link href="/">Inicio</Link>
           <Link href="/4-dias-en-asturias-en-pareja/">Ruta de cuatro días</Link>
           <Link href="/fin-de-semana-en-asturias-en-pareja/">Escapada de fin de semana</Link>
+          <Link href="/planes-en-pareja-en-asturias/">Planes en pareja</Link>
+          <Link href="/nuestra-mirada/">Nuestra mirada</Link>
           <Link href="/politica-de-cookies/">Política de cookies</Link>
         </nav>
         <span className="footer-small">© {new Date().getFullYear()} Asturias en pareja</span>
