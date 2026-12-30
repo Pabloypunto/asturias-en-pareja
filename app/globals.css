@@ -1272,3 +1272,7 @@ a { color: inherit; text-decoration: none; }
  .guide-next-reading>.guide-next-links{grid-column:1}
  .guide-next-reading h2{font-size:24px}
 }
+
+
+.plans-page .site-footer,.about-page .site-footer{width:100%}
+.plans-page .site-header,.about-page .site-header{width:100%}
