@@ -92,7 +92,7 @@ const stays = [
     text: "Es la opción más equilibrada si queréis seguir el itinerario tal como está planteado. Permite salir hacia Tazones y Rodiles el sábado y alcanzar Lastres y Colunga el domingo sin cambiar de alojamiento. Buscad una casa rural o un hotel pequeño en las parroquias cercanas si priorizáis tranquilidad; elegid el centro de Villaviciosa si preferís salir a cenar caminando.",
     options: [
       { name: "La Corte de Lugás", detail: "Hotel rural en una casona del siglo XVIII, en un entorno tranquilo a pocos kilómetros de Villaviciosa. Encaja si buscáis que el alojamiento también forme parte de la escapada.", url: "https://www.lacortedelugas.com/" },
-      { name: "La Casona de Amandi", detail: "Casa de estilo indiano con jardín y pocas habitaciones, en el entorno de Villaviciosa. Una alternativa de ambiente clásico para quienes prefieren alojarse en una casa con historia.", url: "https://www.lacasonadeamandi.com/" },
+      { name: "La Casona de Amandi", detail: "Casa de estilo indiano con jardín y pocas habitaciones, en el entorno de Villaviciosa. Una alternativa de ambiente clásico para quienes prefieren alojarse en una casa con historia.", url: "https://lacasonadeamandi.com/" },
     ],
   },
   {
