@@ -144,7 +144,7 @@ export default function WeekendPage() {
           <a href="#resumen">Resumen</a>
           <a href="#itinerario">Itinerario</a>
           <a href="#estaciones">Según la estación</a>
-        <a href="#dormir">Dónde dormir</a>
+          <a href="#dormir">Dónde dormir</a>
         </nav>
         <span className="header-note">GUÍA DE VIAJE · 48 HORAS</span>
       </header>
@@ -182,6 +182,7 @@ export default function WeekendPage() {
         <span>EN ESTA GUÍA</span>
         <a href="#resumen">La escapada en un vistazo</a>
         <a href="#itinerario">Día a día</a>
+        <a href="#estaciones">Según la estación</a>
         <a href="#dormir">Dónde dormir</a>
         <a href="#consejos">Consejos prácticos</a>
         <a href="#alternativas">Si preferís otra zona</a>
