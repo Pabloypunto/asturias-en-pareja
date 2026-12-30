@@ -69,9 +69,9 @@ export default function AboutPage() {
       <section className="about-transparency">
         <div><span>03 / TRANSPARENCIA</span><h2>Qué podéis esperar de nuestras recomendaciones.</h2></div>
         <div className="about-transparency-copy">
-          <p>Asturias en pareja es una guía editorial independiente. La inclusión de un establecimiento o actividad responde a su encaje en el contenido, no implica que exista una colaboración comercial ni que hayamos recibido una invitación.</p>
+          <p>Asturias en pareja es una guía editorial independiente. La presencia de un establecimiento o actividad responde a su encaje en el contenido. Si en algún momento una recomendación estuviera vinculada a una colaboración comercial, se indicaría de forma clara.</p>
           <p>No afirmamos haber probado personalmente cada restaurante, alojamiento o actividad que aparece en la web. Diferenciamos las propuestas editoriales de la información que debe confirmar el proveedor y enlazamos, siempre que es posible, a fuentes oficiales para consultar las condiciones vigentes.</p>
-          <p>Los horarios, precios, servicios, accesos y disponibilidad pueden cambiar. Antes de reservar o desplazarse, comprobadlos con el establecimiento o el organismo responsable. Si detectáis un dato desactualizado, podéis escribirnos para revisarlo.</p>
+          <p>Los horarios, precios, servicios, accesos y disponibilidad pueden cambiar. Antes de reservar o desplazarse, comprobadlos con el establecimiento o el organismo responsable. Las recomendaciones se revisan cuando hay información suficiente para confirmar un cambio.</p>
         </div>
       </section>
 
