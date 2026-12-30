@@ -406,6 +406,13 @@ export default function FourDaysPage() {
         <details><summary>¿Hay que reservar restaurantes y actividades?</summary><p>Conviene reservar las experiencias con aforo limitado, como Tito Bustillo y las visitas a llagares, además de los restaurantes que queráis convertir en una comida especial. Revisad horarios y condiciones directamente con cada establecimiento.</p></details>
       </section>
 
+      <section className="weekend-related">
+        <span className="guide-section-no">OTRA FORMA DE DESCUBRIR ASTURIAS</span>
+        <h2>¿Solo tenéis un fin de semana?</h2>
+        <p>Si buscáis una escapada más corta, hemos preparado una ruta de dos días entre Villaviciosa, Tazones, Rodiles y Lastres, con una sola base y tiempo para disfrutar de cada parada.</p>
+        <Link href="/fin-de-semana-en-asturias-en-pareja/">Ver la escapada de fin de semana <span>↗</span></Link>
+      </section>
+
       <section className="guide-end">
         <p>ASTURIAS EN PAREJA · GUÍA DE VIAJE</p>
         <h2>Cuatro días son el principio. Dejad algo pendiente para volver.</h2>
