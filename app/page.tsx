@@ -53,7 +53,8 @@ export default function Home() {
         </Link>
         <nav className="main-nav" aria-label="Navegación principal">
           <a href="#rutas">Rutas</a>
-          <a href="#manera-de-viajar">La mirada</a>
+          <Link href="/nuestra-mirada/">La mirada</Link>
+          <Link href="/planes-en-pareja-en-asturias/">Planes</Link>
           <a href="#cuaderno">Cuaderno</a>
         </nav>
         <span className="header-note">GUÍA INDEPENDIENTE · ASTURIAS</span>
