@@ -470,6 +470,16 @@ export default function FourDaysPage() {
         </div>
       </section>
 
+
+      <section className="guide-decision">
+        <div><span className="guide-section-no">UNA DECISIÓN ANTES DE RESERVAR</span><h2>No intentéis convertir los cuatro días en una lista de obligaciones.</h2></div>
+        <div className="guide-decision-steps">
+          <article><span>01</span><div><h3>Reservad primero lo que tiene aforo.</h3><p>Tito Bustillo y las visitas guiadas a llagares condicionan el horario. Comprobad calendario y disponibilidad antes de cerrar el resto del día.</p></div></article>
+          <article><span>02</span><div><h3>Elegid una comida especial, no cuatro.</h3><p>Una reserva gastronómica importante puede marcar el ritmo de una jornada. Para las demás comidas, dejad margen para decidir según dónde os encontréis.</p></div></article>
+          <article><span>03</span><div><h3>Proteged el tiempo de carretera y las pausas.</h3><p>La ruta cambia de base una vez. Evitad añadir desvíos largos a días que ya incluyen visitas con horario o accesos sujetos a regulación.</p></div></article>
+        </div>
+      </section>
+
       <section className="guide-faq">
         <span className="guide-section-no">05 / DUDAS FRECUENTES</span>
         <h2>Antes de organizar cuatro días en Asturias en pareja</h2>
@@ -484,6 +494,15 @@ export default function FourDaysPage() {
         <h2>¿Solo tenéis un fin de semana?</h2>
         <p>Si buscáis una escapada más corta, hemos preparado una ruta de dos días entre Villaviciosa, Tazones, Rodiles y Lastres, con una sola base y tiempo para disfrutar de cada parada.</p>
         <Link href="/fin-de-semana-en-asturias-en-pareja/">Ver la escapada de fin de semana <span>↗</span></Link>
+      </section>
+
+      <section className="guide-next-reading">
+        <span className="guide-section-no">SEGUIR DESCUBRIENDO</span>
+        <div><h2>El recorrido es solo una parte del viaje.</h2><p>Si queréis elegir una experiencia concreta o conocer el criterio detrás de nuestras recomendaciones, podéis continuar por estas dos páginas.</p></div>
+        <div className="guide-next-links">
+          <Link href="/planes-en-pareja-en-asturias/">Planes en pareja en Asturias <span>↗</span></Link>
+          <Link href="/nuestra-mirada/">Nuestra mirada y criterios editoriales <span>↗</span></Link>
+        </div>
       </section>
 
       <section className="guide-end">
