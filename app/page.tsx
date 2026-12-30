@@ -15,9 +15,9 @@ const routeNotes = [
     number: "02",
     title: "Escapadas de fin de semana",
     area: "DOS DÍAS, BIEN APROVECHADOS",
-    detail: "Una base, un recorrido asumible y tiempo para disfrutar del lugar al que habéis venido.",
-    href: "#proximamente",
-    action: "Próximamente",
+    detail: "Dos días entre Villaviciosa, Tazones, Rodiles y Lastres: mar, gastronomía y una escapada sin grandes desplazamientos.",
+    href: "/fin-de-semana-en-asturias-en-pareja/",
+    action: "Leer la escapada",
   },
   {
     number: "03",
